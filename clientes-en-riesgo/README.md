@@ -25,7 +25,7 @@ Un equipo de CRM o Customer Analytics con presupuesto limitado de retención que
 5. **Modelo de abandono** (no compra en 90 días) con fechas de corte: entreno con la foto del 1 de junio de 2011 y pruebo con la del 10 de setiembre (validación fuera de tiempo). Comparo regla simple, regresión logística y gradient boosting con AUC, PR-AUC, curva de ganancia y calibración.
 6. **Valor en riesgo** = probabilidad de abandono × valor esperado a 90 días, y matriz de riesgo y valor.
 7. **Tamaño óptimo de la campaña** con supuestos explícitos y tabla de sensibilidad.
-8. **Entregables para negocio:** tablas para Power BI, dashboard HTML, memo y guion.
+8. **Entregables para negocio:** tablas para Power BI, dashboard HTML y memo.
 
 ## Resultados
 
