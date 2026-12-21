@@ -1,0 +1,18 @@
+store,brand,en_alerta,direccion,semana_alerta,desvio_ult4_%,marca,qué pasa,error habitual del modelo_%,acción sugerida,cambio vs error habitual_%
+32,10,True,1.0,158.0,-52.825834483144305,Dominick's 64,venta más baja de lo normal para la serie,-64.93873463276091,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",116.46816913576777
+53,10,True,1.0,158.0,-65.57517531686588,Dominick's 64,venta más baja de lo normal para la serie,-62.83810190420247,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",71.09085440984848
+49,11,True,1.0,159.0,38.98244383065732,Dominick's 128,venta más baja de lo normal para la serie,-11.130045665517695,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",57.64119870054745
+44,9,True,-1.0,159.0,-60.95275136194081,Florida Gold 64,venta más alta de lo normal para la serie,24.014255860163725,Revisar si hay distribución nueva o demanda creciente; subir pedido,-57.14641606279485
+116,10,True,1.0,158.0,-56.09213574506741,Dominick's 64,venta más baja de lo normal para la serie,-61.56494192278592,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",53.53732124239612
+107,7,True,-1.0,158.0,-16.29883670337957,Citrus Hill 64,venta más alta de lo normal para la serie,72.5898505061749,Revisar si hay distribución nueva o demanda creciente; subir pedido,-48.47052869941061
+68,3,True,-1.0,159.0,-25.492064881459918,Florida's Natural 64,venta más alta de lo normal para la serie,31.548193293698688,Revisar si hay distribución nueva o demanda creciente; subir pedido,-43.95083829232244
+74,7,True,-1.0,157.0,-6.268618887807986,Citrus Hill 64,venta más alta de lo normal para la serie,58.72224881218629,Revisar si hay distribución nueva o demanda creciente; subir pedido,-40.80659700479562
+75,2,True,-1.0,158.0,-23.049947764547085,Tropicana Premium 96,venta más alta de lo normal para la serie,26.64454585501186,Revisar si hay distribución nueva o demanda creciente; subir pedido,-37.72285287398537
+21,3,True,-1.0,159.0,-22.53705129840624,Florida's Natural 64,venta más alta de lo normal para la serie,18.74768972680656,Revisar si hay distribución nueva o demanda creciente; subir pedido,-35.61644595924412
+5,7,True,-1.0,158.0,-8.442615258431996,Citrus Hill 64,venta más alta de lo normal para la serie,40.81915467156869,Revisar si hay distribución nueva o demanda creciente; subir pedido,-34.72623025832071
+28,7,True,-1.0,158.0,-2.8320794302204244,Citrus Hill 64,venta más alta de lo normal para la serie,44.84151721925609,Revisar si hay distribución nueva o demanda creciente; subir pedido,-33.11956058823825
+75,3,True,-1.0,157.0,-10.535800558883057,Florida's Natural 64,venta más alta de lo normal para la serie,36.28572592794641,Revisar si hay distribución nueva o demanda creciente; subir pedido,-29.216594970419653
+40,11,True,1.0,160.0,32.69504551744649,Dominick's 128,venta más baja de lo normal para la serie,6.911075949653167,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",27.835434785493398
+32,7,True,-1.0,158.0,2.5580096480729786,Citrus Hill 64,venta más alta de lo normal para la serie,48.38820364582877,Revisar si hay distribución nueva o demanda creciente; subir pedido,-25.502401310967016
+75,8,True,-1.0,157.0,11.319470003418708,Tree Fresh 64,venta más alta de lo normal para la serie,37.50796044467282,Revisar si hay distribución nueva o demanda creciente; subir pedido,-17.906177812790446
+101,5,True,1.0,159.0,-28.238905416889317,Minute Maid 64,venta más baja de lo normal para la serie,-23.41551335081491,"Revisar quiebres, cambios de surtido o competencia; bajar pedido",5.4446336929168115

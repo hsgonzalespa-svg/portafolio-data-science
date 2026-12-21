@@ -1,0 +1,5 @@
+data/raw/*
+!data/raw/.gitkeep
+powerbi/tablas/fact_ventas.csv
+.ipynb_checkpoints/
+__pycache__/
