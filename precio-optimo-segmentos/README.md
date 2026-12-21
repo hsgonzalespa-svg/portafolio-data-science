@@ -55,7 +55,7 @@ El dataset no trae costos: supongo un margen bruto de 40% y pruebo 30% y 50%. El
 
 ## Documentación
 
-La [documentación del análisis](docs/documentacion_analisis.md) explica cada decisión de método y sus alternativas, los supuestos, la validación y cómo leer cada resultado. Las [preguntas de entrevista](preguntas_entrevista.md) resumen cómo defender el proyecto.
+La [documentación del análisis](docs/documentacion_analisis.md) explica cada decisión de método y sus alternativas, los supuestos, la validación y cómo leer cada resultado.
 
 ## Cómo correrlo
 
@@ -79,6 +79,5 @@ El notebook completo tarda unos 8 minutos (la elección del número de segmentos
 │   ├── precio_optimo_segmentos.html   # el notebook para leer en el navegador
 │   └── figuras/
 ├── src/descargar_datos.py
-├── preguntas_entrevista.md
 └── requirements.txt
 ```

@@ -10,7 +10,6 @@ Un equipo de CRM o Customer Analytics con presupuesto limitado de retención que
 
 - [Dashboard interactivo](reports/dashboard_clientes.html) (HTML) y [guía para armarlo en Power BI](powerbi/guia_dashboard.md)
 - [Memo ejecutivo de una página](memo_ejecutivo.md)
-- [Guion del video de 3 minutos](guion_video.md)
 - [Notebook completo](notebooks/clientes_en_riesgo.ipynb) ([versión HTML](reports/clientes_en_riesgo.html))
 
 ## Datos
@@ -79,7 +78,6 @@ jupyter notebook notebooks/clientes_en_riesgo.ipynb
 │   ├── guia_dashboard.md
 │   └── tablas/                   # tablas para Power BI (fact_ventas.csv no se sube por tamaño)
 ├── memo_ejecutivo.md
-├── guion_video.md
 ├── src/preparar_datos.py
 └── requirements.txt
 ```
