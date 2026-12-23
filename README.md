@@ -1,8 +1,8 @@
 # Portafolio de Data Science · Hillary Gonzales
 
-Ingeniera en Lima, Perú. Trabajo en Data Science aplicada a negocio: modelos que se usan para decidir, dashboards que se leen y monitoreo para que los modelos sigan funcionando.
+Egresada de Ingeniería de la Información de la Universidad del Pacífico, en Lima, Perú. Trabajo en Data Science aplicada a negocio: modelos que se usan para decidir, dashboards que se leen y monitoreo para que los modelos sigan funcionando.
 
-**Me interesa:** Customer Analytics, Revenue Growth Management, Trade Marketing y planeamiento de demanda en consumo masivo y retail.
+**Me interesa:** Customer Analytics, Revenue Growth Management, Trade Marketing y planeamiento de demanda en banca, consumo masivo y retail.
 
 **Herramientas:** Python (pandas, NumPy, scikit-learn, statsmodels, SciPy) · SQL · Power BI · Databricks / Spark · Excel
 
