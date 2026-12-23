@@ -1,0 +1,7 @@
+pyspark>=3.5
+pandas>=2.0,<3
+pyarrow
+pyyaml
+matplotlib>=3.8
+pytest
+jupyter

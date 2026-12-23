@@ -1,0 +1,86 @@
+[
+  {
+    "nombre": "llave única movimientos.trans_id",
+    "ok": true,
+    "detalle": "1,056,320 filas, 1,056,320 llaves",
+    "critico": true
+  },
+  {
+    "nombre": "llave única cuentas.account_id",
+    "ok": true,
+    "detalle": "4,500 filas, 4,500 llaves",
+    "critico": true
+  },
+  {
+    "nombre": "llave única clientes.client_id",
+    "ok": true,
+    "detalle": "5,369 filas, 5,369 llaves",
+    "critico": true
+  },
+  {
+    "nombre": "llave única prestamos.loan_id",
+    "ok": true,
+    "detalle": "682 filas, 682 llaves",
+    "critico": true
+  },
+  {
+    "nombre": "llave única prestamos.account_id",
+    "ok": true,
+    "detalle": "682 filas, 682 llaves",
+    "critico": true
+  },
+  {
+    "nombre": "integridad movimientos → cuentas",
+    "ok": true,
+    "detalle": "0 filas sin account_id válido",
+    "critico": true
+  },
+  {
+    "nombre": "integridad préstamos → cuentas",
+    "ok": true,
+    "detalle": "0 filas sin account_id válido",
+    "critico": true
+  },
+  {
+    "nombre": "integridad disposiciones → clientes",
+    "ok": true,
+    "detalle": "0 filas sin client_id válido",
+    "critico": true
+  },
+  {
+    "nombre": "integridad tarjetas → disposiciones",
+    "ok": true,
+    "detalle": "0 filas sin disp_id válido",
+    "critico": true
+  },
+  {
+    "nombre": "sin nulos en movimientos (fecha, monto, saldo, account_id)",
+    "ok": true,
+    "detalle": "0 filas con nulos",
+    "critico": true
+  },
+  {
+    "nombre": "sin nulos en clientes (fecha_nacimiento)",
+    "ok": true,
+    "detalle": "0 filas con nulos",
+    "critico": true
+  },
+  {
+    "nombre": "movimientos después del corte",
+    "ok": true,
+    "detalle": "0 movimientos se excluyen del corte",
+    "critico": false
+  },
+  {
+    "nombre": "montos no negativos",
+    "ok": true,
+    "detalle": "0 montos negativos",
+    "critico": true
+  },
+  {
+    "nombre": "conciliación de saldos",
+    "ok": true,
+    "detalle": "93.89% de 810,268 días con movimientos cuadran con el cierre del día anterior",
+    "critico": true
+  }
+]

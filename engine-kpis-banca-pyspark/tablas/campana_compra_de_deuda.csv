@@ -1,0 +1,12 @@
+account_id,client_id,region,edad,segmento_saldo,saldo_prom,ingreso_prom_mes,monto_ofertable,monto_prestamo_otro_banco,retiros_efectivo_mes,gasto_efectivo_mes,prob_riesgo,prioridad,campana,producto
+1506,1825,east Bohemia,24,Muy bajo,15053.07,6656.5,71000,9498.0,1.67,7545.5,0.1216,8343.04,compra_de_deuda,Préstamo de consumo (compra de deuda)
+3300,3992,north Moravia,50,Alto,51287.6,50612.17,307000,7786.5,4.0,39722.5,0.0272,7574.71,compra_de_deuda,Préstamo de consumo (compra de deuda)
+1125,1350,Prague,39,Alto,54347.75,62210.17,246000,7895.0,4.17,46568.67,0.1059,7058.92,compra_de_deuda,Préstamo de consumo (compra de deuda)
+3951,4766,west Bohemia,31,Muy bajo,12707.28,5996.17,64000,7284.0,1.67,5178.83,0.1273,6356.75,compra_de_deuda,Préstamo de consumo (compra de deuda)
+509,611,north Bohemia,46,Medio,36747.07,16456.83,177000,6261.0,3.33,14635.5,0.0251,6103.85,compra_de_deuda,Préstamo de consumo (compra de deuda)
+1177,1417,west Bohemia,32,Bajo,24254.5,22275.5,221000,6306.0,2.83,16508.83,0.0883,5749.18,compra_de_deuda,Préstamo de consumo (compra de deuda)
+811,973,south Bohemia,28,Alto,55580.28,33615.83,363000,5171.7,3.5,35725.0,0.0025,5158.77,compra_de_deuda,Préstamo de consumo (compra de deuda)
+3872,4667,west Bohemia,57,Medio,31888.9,18797.5,142000,2502.2,2.67,6170.33,0.0263,2436.39,compra_de_deuda,Préstamo de consumo (compra de deuda)
+1866,2264,central Bohemia,55,Medio,39123.37,15917.17,0,1896.0,3.5,6272.17,0.0314,1836.47,compra_de_deuda,Préstamo de consumo (compra de deuda)
+3242,3921,west Bohemia,40,Bajo,25612.0,10071.17,0,1551.0,2.83,5238.83,0.0265,1509.9,compra_de_deuda,Préstamo de consumo (compra de deuda)
+1259,1520,north Moravia,42,Medio,33584.23,15894.67,145000,1429.0,3.67,10528.83,0.0367,1376.56,compra_de_deuda,Préstamo de consumo (compra de deuda)

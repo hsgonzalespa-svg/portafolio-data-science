@@ -1,0 +1,332 @@
+account_id,client_id,region,edad,segmento_saldo,saldo_prom,ingreso_prom_mes,monto_ofertable,monto_prestamo_otro_banco,retiros_efectivo_mes,gasto_efectivo_mes,prob_riesgo,prioridad,campana,producto
+1286,1556,south Moravia,48,Muy alto,79686.5,88455.83,649000,0.0,4.33,84060.17,0.0034,84060.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3450,4172,Prague,53,Muy alto,79639.97,75528.17,815000,0.0,4.83,81612.5,0.0273,81612.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1066,1279,south Bohemia,42,Muy alto,72041.63,76507.0,826000,0.0,4.17,79424.67,0.0083,79424.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+319,389,east Bohemia,24,Muy alto,83538.5,93769.17,974000,0.0,3.5,77991.67,0.0076,77991.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+30,38,north Bohemia,25,Muy alto,61017.1,76324.17,824000,0.0,3.33,77698.0,0.0608,77698.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4434,5347,north Bohemia,49,Muy alto,78078.57,85973.17,766000,0.0,3.67,77691.0,0.0131,77691.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2660,3211,Prague,31,Alto,51979.03,78952.5,852000,0.0,4.33,76753.83,0.2091,76753.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3771,4547,west Bohemia,55,Muy alto,89973.83,76925.17,830000,0.0,4.0,76607.5,0.0015,76607.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10973,13490,south Bohemia,29,Alto,50520.58,70214.33,758000,0.0,4.5,75999.33,0.0899,75999.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1583,1917,north Moravia,29,Muy alto,76751.77,91296.5,986000,0.0,3.5,74899.17,0.0833,74899.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3402,4113,north Moravia,51,Muy alto,88242.25,81246.33,745000,0.0,3.67,72412.0,0.0008,72412.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9826,12092,north Moravia,21,Muy alto,62389.97,77377.0,835000,0.0,4.33,72104.0,0.0414,72104.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4851,5858,east Bohemia,46,Muy alto,59725.03,88180.0,798000,0.0,3.83,71362.83,0.0322,71362.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5817,7043,north Moravia,58,Muy alto,61319.67,88057.33,839000,0.0,3.67,71204.33,0.0621,71204.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2633,3178,west Bohemia,29,Alto,51337.37,76284.5,823000,0.0,3.17,70443.83,0.0773,70443.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1313,1588,east Bohemia,48,Alto,47251.43,70619.83,762000,0.0,3.83,70163.5,0.0414,70163.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2265,2742,south Moravia,50,Alto,55716.75,61554.0,664000,0.0,4.17,69236.5,0.0746,69236.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1464,1775,north Moravia,55,Muy alto,82605.83,57970.33,626000,0.0,3.67,67780.5,0.0056,67780.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2857,3451,south Bohemia,24,Medio,38900.43,65363.17,478000,0.0,4.0,67360.67,0.16,67360.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6289,7594,south Moravia,49,Muy alto,79992.45,65273.33,704000,0.0,3.5,67140.17,0.0108,67140.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2338,2826,south Moravia,63,Muy alto,71874.7,59593.83,643000,0.0,4.17,67104.0,0.0191,67104.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3223,3898,Prague,50,Alto,54094.72,66107.33,713000,0.0,3.67,66701.5,0.2339,66701.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4462,5384,north Moravia,63,Muy alto,58601.65,65348.83,705000,0.0,4.5,66535.17,0.0683,66535.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4383,5281,north Moravia,57,Muy alto,63931.78,79617.5,559000,0.0,4.17,65734.33,0.1021,65734.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9225,11359,central Bohemia,26,Muy alto,75969.02,65346.33,705000,0.0,3.5,65707.33,0.0078,65707.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3967,4786,south Moravia,60,Muy alto,77000.03,66732.67,720000,0.0,3.33,65535.33,0.0023,65535.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+532,640,west Bohemia,19,Muy alto,65493.33,64713.67,698000,0.0,3.17,64804.83,0.0202,64804.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2894,3498,south Bohemia,60,Muy alto,89351.78,56592.67,611000,0.0,3.83,64515.0,0.0007,64515.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7011,8463,north Moravia,51,Muy alto,83269.48,59413.17,641000,0.0,3.83,63880.17,0.0018,63880.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1139,1370,north Bohemia,33,Muy alto,71032.65,72047.5,735000,0.0,4.0,63582.0,0.0117,63582.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3364,4067,south Bohemia,39,Muy alto,81815.67,73615.67,597000,0.0,4.67,63403.33,0.0045,63403.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3690,4450,north Moravia,49,Muy alto,71669.27,64632.5,535000,0.0,3.0,62383.33,0.0105,62383.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5228,6317,north Moravia,41,Muy alto,58651.63,54937.83,593000,0.0,5.0,61795.83,0.0072,61795.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+501,603,central Bohemia,32,Muy alto,85685.77,66514.5,718000,0.0,3.5,61746.0,0.0012,61746.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4969,6001,south Moravia,61,Muy alto,72473.82,76310.33,525000,0.0,3.83,61198.5,0.0143,61198.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2222,2691,east Bohemia,34,Muy alto,79573.97,60630.83,654000,0.0,3.33,61078.83,0.0075,61078.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+291,353,central Bohemia,33,Muy alto,81084.43,84519.67,910000,0.0,3.5,60548.5,0.0478,60548.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4276,5152,east Bohemia,23,Muy alto,85732.6,70534.33,761000,0.0,3.5,59912.17,0.0007,59912.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+645,774,north Moravia,25,Muy alto,82359.05,73508.5,309000,0.0,3.17,59845.5,0.002,59845.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1247,1505,west Bohemia,27,Muy alto,75099.12,72814.83,786000,0.0,3.83,59786.17,0.0206,59786.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3713,4477,south Bohemia,41,Muy alto,97429.33,68348.0,738000,0.0,3.0,59257.17,0.0018,59257.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6463,7800,south Bohemia,41,Muy alto,73521.02,70008.0,756000,0.0,3.67,58952.0,0.0097,58952.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5129,6191,north Moravia,46,Muy alto,61963.73,55466.83,599000,0.0,4.17,58833.67,0.0199,58833.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1948,2368,south Moravia,55,Muy alto,79206.78,72212.67,753000,0.0,3.5,58804.67,0.0117,58804.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1274,1537,south Moravia,19,Muy alto,63752.95,65991.0,712000,0.0,4.67,58694.5,0.1124,58694.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+218,263,north Moravia,36,Alto,45327.12,54045.5,583000,0.0,3.83,58674.0,0.077,58674.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3156,3816,Prague,32,Alto,58095.03,55776.67,602000,0.0,3.5,58247.83,0.0727,58247.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7231,8726,central Bohemia,45,Muy alto,77385.87,65401.0,706000,0.0,3.5,57795.5,0.0181,57795.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11317,13912,east Bohemia,23,Muy alto,70084.17,66176.0,576000,0.0,3.67,57124.0,0.0081,57124.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3674,4428,north Bohemia,44,Muy alto,84022.53,69355.33,406000,0.0,4.83,56984.33,0.0013,56984.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2759,3332,east Bohemia,29,Alto,56942.72,62776.67,221000,0.0,4.0,56742.17,0.0248,56742.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4743,5722,south Moravia,39,Muy alto,83037.27,60234.83,650000,0.0,3.17,56690.33,0.0012,56690.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+378,458,north Moravia,37,Muy alto,58346.8,65200.67,396000,0.0,3.67,56589.67,0.0477,56589.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1029,1236,west Bohemia,31,Muy alto,78033.48,69058.0,452000,0.0,3.5,56408.5,0.0261,56408.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9627,11851,south Moravia,28,Muy alto,73708.18,65538.0,707000,0.0,3.33,55633.33,0.002,55633.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2838,3430,central Bohemia,47,Muy alto,93715.12,64308.5,624000,0.0,3.33,55591.67,0.0009,55591.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+452,544,south Moravia,50,Muy alto,61979.8,59188.83,457000,0.0,3.67,55242.17,0.0293,55242.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3768,4544,east Bohemia,43,Medio,41209.32,53550.33,578000,0.0,3.5,55143.0,0.0368,55143.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1169,1408,east Bohemia,29,Muy alto,87211.35,71792.83,496000,0.0,3.17,54697.67,0.0015,54697.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3862,4656,Prague,56,Alto,54296.1,72285.17,654000,0.0,4.0,54689.33,0.1653,54689.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1725,2092,north Moravia,53,Alto,43748.38,51859.17,560000,0.0,3.5,54637.33,0.0196,54637.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5868,7100,east Bohemia,37,Muy alto,96651.58,56468.5,609000,0.0,3.0,54503.83,0.0011,54503.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5794,7010,north Moravia,31,Muy alto,73212.6,58170.33,628000,0.0,3.33,54302.17,0.0011,54302.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2938,3548,Prague,23,Muy alto,71514.15,62820.17,606000,0.0,3.33,54098.67,0.0359,54098.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1838,2229,north Moravia,54,Muy alto,66614.15,63070.5,359000,0.0,4.0,54092.0,0.0817,54092.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11021,13548,Prague,22,Muy alto,87850.7,54645.33,590000,0.0,4.0,53851.0,0.0018,53851.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3389,4098,central Bohemia,60,Muy alto,65793.12,50153.83,365000,0.0,3.17,53371.17,0.0104,53371.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1338,1619,north Moravia,56,Muy alto,89060.83,69524.67,587000,0.0,3.5,53274.0,0.0035,53274.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1407,1705,south Bohemia,52,Muy alto,77670.2,70333.17,223000,0.0,4.0,53234.33,0.0041,53234.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2007,2437,east Bohemia,62,Alto,54481.47,58694.83,633000,0.0,3.33,53153.5,0.0373,53153.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10105,12432,south Moravia,33,Muy alto,73853.58,56415.67,609000,0.0,4.5,52689.0,0.0045,52689.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5648,6827,south Moravia,29,Muy alto,68734.75,49652.5,536000,0.0,3.83,52404.5,0.0019,52404.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3089,3737,central Bohemia,50,Muy alto,68564.95,60172.33,649000,0.0,3.83,52231.17,0.005,52231.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3689,4449,central Bohemia,49,Muy alto,62966.57,60620.0,654000,0.0,3.5,52119.33,0.0374,52119.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1124,1349,west Bohemia,30,Muy alto,71224.0,56500.17,573000,0.0,3.67,52113.83,0.0111,52113.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2245,2719,west Bohemia,34,Muy alto,95187.33,72172.33,779000,0.0,3.0,52107.0,0.0005,52107.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3311,4003,central Bohemia,49,Muy alto,79237.17,61708.17,521000,0.0,3.0,52089.33,0.004,52089.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9633,11857,north Moravia,46,Alto,47474.8,48947.5,528000,0.0,3.83,51962.5,0.1931,51962.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8982,11063,south Moravia,43,Muy alto,86750.2,57133.17,617000,0.0,4.0,51924.17,0.0007,51924.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+82,97,west Bohemia,33,Muy alto,74001.93,53229.67,574000,0.0,3.33,51255.83,0.0054,51255.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3337,4034,south Moravia,61,Muy alto,64868.48,65941.5,505000,0.0,3.0,50891.17,0.0255,50891.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3374,4080,south Bohemia,55,Alto,42155.0,59759.67,645000,0.0,3.83,50728.83,0.1615,50728.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1801,2181,east Bohemia,30,Muy alto,85501.38,58604.5,482000,0.0,4.33,50400.0,0.0015,50400.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3920,4727,north Moravia,28,Alto,51810.25,57311.17,618000,0.0,3.0,50337.33,0.0469,50337.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7907,9775,north Moravia,38,Muy alto,78069.95,54360.5,359000,0.0,4.0,50258.33,0.0066,50258.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8153,10070,central Bohemia,24,Alto,47542.37,59786.67,645000,0.0,3.33,50198.83,0.2012,50198.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1598,1936,south Bohemia,43,Muy alto,61489.07,65551.33,512000,0.0,3.33,50186.0,0.0994,50186.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1939,2355,central Bohemia,50,Muy alto,89316.25,53826.5,470000,0.0,3.5,50122.17,0.001,50122.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4375,5273,north Bohemia,39,Muy alto,58793.18,51873.17,560000,0.0,3.67,50119.67,0.0049,50119.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8899,10963,Prague,54,Muy alto,86839.32,51373.5,421000,0.0,3.5,50041.67,0.0005,50041.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2003,2433,north Bohemia,34,Alto,57766.45,50880.83,549000,0.0,3.5,49438.83,0.0066,49438.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1757,2129,north Moravia,36,Muy alto,63378.8,47776.17,515000,0.0,3.67,49400.17,0.0055,49400.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1813,2197,east Bohemia,36,Muy alto,100334.73,59392.33,612000,0.0,3.67,48895.17,0.002,48895.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1022,1226,north Bohemia,47,Muy alto,78690.38,51690.17,558000,0.0,3.17,48808.33,0.001,48808.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+777,929,west Bohemia,63,Muy alto,71092.0,49326.5,532000,6412.0,4.0,48418.17,0.0027,48418.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1632,1978,south Bohemia,46,Alto,57723.23,38399.33,414000,0.0,3.5,48366.83,0.0083,48366.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3786,4565,south Bohemia,50,Alto,52790.53,52231.17,564000,0.0,3.33,48267.0,0.0437,48267.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8316,10269,north Moravia,58,Muy alto,90550.22,60231.17,650000,0.0,3.83,47806.33,0.0036,47806.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3208,3880,west Bohemia,37,Bajo,27931.63,48733.5,526000,0.0,4.0,47806.0,0.2164,47806.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3499,4227,east Bohemia,35,Muy alto,63698.12,45859.67,495000,0.0,3.5,47413.67,0.0103,47413.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4014,4837,south Moravia,31,Muy alto,59594.77,53272.5,575000,0.0,3.17,47300.0,0.0106,47300.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10789,13261,north Moravia,54,Muy alto,67037.87,60811.0,284000,0.0,3.33,47213.5,0.0396,47213.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7990,9872,central Bohemia,31,Muy alto,77286.92,57937.5,368000,0.0,3.33,47189.5,0.0022,47189.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9833,12102,south Bohemia,30,Alto,55618.05,54400.67,352000,0.0,3.67,47114.5,0.0061,47114.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3510,4238,north Bohemia,27,Muy alto,77704.92,38075.33,411000,0.0,3.0,47109.5,0.0017,47109.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1684,2044,north Bohemia,37,Muy alto,70137.67,47599.0,514000,0.0,3.0,47025.33,0.0106,47025.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8381,10355,south Bohemia,22,Alto,50608.35,56219.67,580000,0.0,3.33,46976.83,0.2158,46976.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3418,4132,east Bohemia,36,Alto,46045.83,47205.17,509000,0.0,3.5,46892.17,0.1534,46892.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6678,8064,south Moravia,32,Alto,49462.53,49659.67,536000,0.0,3.5,46871.17,0.0854,46871.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1125,1350,Prague,39,Alto,54347.75,62210.17,246000,7895.0,4.17,46568.67,0.1059,46568.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+525,631,north Moravia,42,Alto,54585.93,66503.0,485000,0.0,3.17,46532.83,0.0507,46532.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2246,2720,Prague,49,Alto,52656.28,62911.83,679000,0.0,3.0,46234.67,0.0746,46234.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3228,3904,west Bohemia,59,Medio,39825.02,54554.67,450000,0.0,3.67,46022.67,0.073,46022.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4484,5409,south Moravia,50,Muy alto,85829.1,41580.5,449000,0.0,3.0,45788.83,0.005,45788.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2295,2778,south Moravia,34,Muy alto,63183.38,59845.83,646000,0.0,3.0,45760.0,0.1102,45760.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1114,1335,central Bohemia,37,Alto,51200.97,59338.0,520000,0.0,3.0,45755.17,0.0381,45755.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7769,9611,west Bohemia,40,Muy alto,86287.65,46138.83,498000,0.0,4.0,45741.0,0.0086,45741.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1967,2392,west Bohemia,43,Medio,36775.55,64554.33,187000,0.0,3.17,45738.83,0.1331,45738.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3634,4383,south Bohemia,35,Muy alto,75026.2,52553.5,567000,0.0,3.0,45559.0,0.0046,45559.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3407,4118,west Bohemia,20,Alto,51792.23,48928.33,528000,0.0,3.17,45423.5,0.0846,45423.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1263,1524,west Bohemia,36,Muy alto,63054.97,51368.5,554000,0.0,3.33,45406.17,0.012,45406.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7765,9606,east Bohemia,49,Muy alto,64906.07,56222.5,311000,0.0,3.5,45363.83,0.031,45363.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11111,13657,Prague,35,Muy alto,86772.58,51573.83,386000,0.0,4.0,45087.0,0.0013,45087.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4408,5312,north Moravia,51,Muy alto,69296.75,40472.67,251000,0.0,3.5,44500.5,0.0124,44500.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4626,5574,central Bohemia,28,Muy alto,63147.0,47234.33,510000,0.0,3.17,44445.5,0.0187,44445.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1808,2190,west Bohemia,24,Alto,57804.0,40208.5,434000,0.0,3.67,44242.17,0.1098,44242.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10068,12382,Prague,43,Muy alto,59448.05,46578.67,503000,0.0,4.0,44128.83,0.0516,44128.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+595,713,south Bohemia,18,Muy alto,60883.33,58330.67,460000,0.0,3.67,44010.67,0.049,44010.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8027,9915,east Bohemia,31,Alto,45858.27,42052.83,454000,0.0,3.5,43797.33,0.0094,43797.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+733,880,east Bohemia,38,Muy alto,75163.98,47278.83,510000,0.0,3.17,43475.0,0.0035,43475.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1646,1996,Prague,61,Muy alto,78382.77,52901.17,336000,0.0,3.5,42950.0,0.0051,42950.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3074,3716,north Moravia,45,Muy alto,64843.88,45381.83,490000,0.0,3.33,42907.83,0.0206,42907.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4003,4826,west Bohemia,21,Alto,57779.58,43738.0,336000,0.0,3.17,42777.17,0.0671,42777.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3403,4114,south Moravia,34,Muy alto,70233.28,55363.17,597000,0.0,3.17,42771.33,0.0116,42771.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10365,12756,west Bohemia,49,Muy alto,62315.55,66050.33,557000,0.0,3.83,42699.33,0.0203,42699.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4937,5965,central Bohemia,47,Alto,51680.85,52383.17,469000,0.0,4.17,42642.5,0.0352,42642.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3562,4299,east Bohemia,21,Muy alto,74708.78,41041.5,443000,0.0,3.0,42631.17,0.0062,42631.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2918,3525,south Bohemia,24,Medio,40849.2,60393.17,274000,7997.2,3.5,42247.17,0.2241,42247.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3330,4026,north Moravia,53,Muy alto,61963.32,46573.0,297000,0.0,3.0,41963.17,0.0212,41963.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9528,11732,south Bohemia,41,Alto,46734.43,39298.33,424000,0.0,4.0,41706.33,0.0644,41706.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+67,78,south Bohemia,54,Muy alto,62952.45,44947.5,255000,0.0,4.0,41600.17,0.0038,41600.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2187,2647,central Bohemia,58,Muy alto,90741.43,53732.5,580000,0.0,3.17,41447.17,0.0013,41447.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4286,5163,east Bohemia,41,Muy alto,62031.02,48187.0,520000,0.0,4.0,41353.0,0.0237,41353.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1965,2390,south Moravia,60,Muy alto,65052.3,43019.0,121000,0.0,3.17,41254.5,0.0173,41254.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+797,955,south Moravia,28,Medio,31004.6,37118.17,400000,0.0,3.83,41130.17,0.1303,41130.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1374,1662,south Moravia,31,Medio,34043.75,52697.67,569000,0.0,3.33,40965.67,0.0397,40965.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1010,1214,south Moravia,58,Alto,49649.58,46503.33,502000,0.0,3.67,40893.5,0.0598,40893.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2419,2922,west Bohemia,58,Muy alto,84802.22,48325.83,521000,0.0,4.33,40773.5,0.0048,40773.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8523,10517,south Moravia,18,Alto,53347.97,50396.67,544000,0.0,3.5,40763.67,0.0225,40763.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3200,3869,south Bohemia,52,Muy alto,84321.05,42104.5,454000,0.0,3.0,40699.0,0.0033,40699.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+133,160,south Moravia,56,Alto,46666.07,55022.17,416000,0.0,3.17,40580.0,0.1213,40580.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2859,3454,central Bohemia,49,Muy alto,67827.07,43236.5,466000,0.0,3.0,40562.67,0.0159,40562.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3789,4569,central Bohemia,27,Muy alto,70700.63,55007.67,189000,0.0,3.67,40543.67,0.0137,40543.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1890,2293,Prague,29,Muy bajo,11646.13,36532.17,394000,0.0,3.0,40361.5,0.2343,40361.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+186,226,Prague,56,Muy alto,69112.8,39689.83,181000,0.0,3.5,40338.5,0.0203,40338.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2190,2652,north Bohemia,49,Alto,56427.47,48636.67,393000,0.0,3.0,40243.33,0.0187,40243.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3864,4658,north Bohemia,63,Muy alto,72768.9,48071.83,506000,0.0,3.0,40180.33,0.0035,40180.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9167,11286,south Moravia,58,Muy alto,61301.9,56213.0,428000,0.0,3.17,39820.33,0.0289,39820.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6472,7814,south Moravia,22,Medio,34286.5,41657.5,449000,0.0,4.33,39773.83,0.0573,39773.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7594,9403,south Bohemia,24,Muy alto,63903.57,49192.83,448000,0.0,3.67,39372.0,0.0184,39372.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5270,6367,east Bohemia,28,Muy alto,69957.07,48478.17,523000,0.0,4.17,39327.33,0.003,39327.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1772,2148,west Bohemia,45,Muy alto,70438.0,54348.83,155000,0.0,3.5,39090.17,0.0029,39090.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5574,6731,central Bohemia,55,Muy alto,61342.83,51685.83,130000,0.0,3.33,39058.33,0.0014,39058.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1339,1621,north Moravia,46,Medio,31014.17,30802.0,332000,0.0,3.0,39004.0,0.2085,39004.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8094,9997,north Moravia,36,Medio,39248.25,49842.0,334000,0.0,3.17,38748.0,0.016,38748.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5283,6383,south Bohemia,28,Muy alto,74794.48,49157.17,183000,0.0,3.17,38745.5,0.0011,38745.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9549,11755,central Bohemia,53,Alto,43361.48,45560.83,492000,0.0,3.67,38725.5,0.2242,38725.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3299,3991,central Bohemia,31,Alto,44667.43,32979.33,356000,4676.0,4.0,38570.17,0.1883,38570.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2586,3121,south Moravia,42,Muy alto,77313.13,45862.33,495000,0.0,3.0,38352.0,0.0148,38352.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3496,4224,east Bohemia,21,Muy alto,67012.25,36808.83,397000,0.0,3.17,37989.83,0.0047,37989.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+337,411,south Bohemia,57,Alto,47707.13,41884.67,452000,0.0,3.0,37887.5,0.024,37887.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+574,689,north Moravia,34,Muy alto,71640.9,48693.17,525000,0.0,3.0,37883.33,0.0019,37883.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2762,3335,south Bohemia,31,Muy alto,69918.52,46499.83,254000,0.0,4.0,37808.83,0.0086,37808.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5428,6551,west Bohemia,50,Muy alto,69973.95,42623.17,460000,0.0,4.83,37782.5,0.0259,37782.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+816,980,east Bohemia,37,Muy alto,94130.47,43855.17,311000,0.0,3.5,37662.17,0.0005,37662.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10963,13480,south Bohemia,45,Muy alto,71032.95,40929.0,442000,0.0,3.17,37641.83,0.0094,37641.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1004,1208,north Moravia,23,Muy alto,70648.62,49898.67,538000,0.0,3.0,37470.67,0.0112,37470.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4259,5133,south Moravia,39,Muy alto,66474.48,47785.83,173000,0.0,3.67,37385.0,0.0029,37385.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3424,4139,north Moravia,29,Muy alto,81184.3,42337.5,278000,0.0,3.33,37240.33,0.0028,37240.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9750,12003,north Moravia,22,Alto,49526.03,51625.17,557000,0.0,3.0,37234.67,0.1043,37234.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6473,7815,central Bohemia,52,Alto,48235.78,29476.0,318000,0.0,4.33,37219.5,0.0576,37219.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9583,11794,west Bohemia,28,Muy alto,80474.02,45954.33,14000,0.0,4.33,37131.5,0.0006,37131.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9307,11461,north Moravia,24,Muy alto,78375.65,50044.5,372000,0.0,4.17,36237.33,0.0044,36237.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+245,296,south Moravia,24,Alto,55679.17,38443.83,415000,0.0,3.17,36166.67,0.1037,36166.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4659,5617,south Moravia,40,Muy alto,75185.43,41009.83,442000,0.0,3.0,35845.33,0.0077,35845.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+811,973,south Bohemia,28,Alto,55580.28,33615.83,363000,5171.7,3.5,35725.0,0.0025,35725.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2720,3284,central Bohemia,62,Alto,53824.07,51519.0,332000,0.0,3.0,35345.33,0.0379,35345.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6555,7914,north Bohemia,32,Muy alto,77887.57,33730.67,364000,0.0,4.17,35274.83,0.0011,35274.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3726,4494,south Moravia,46,Medio,40363.35,44356.0,234000,0.0,3.0,35271.33,0.2034,35271.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10670,13123,south Moravia,20,Muy alto,94306.05,40889.0,441000,0.0,3.17,35270.5,0.0004,35270.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1093,1311,south Moravia,42,Medio,34384.9,52148.5,193000,0.0,3.0,35049.67,0.0526,35049.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+176,215,north Moravia,31,Alto,47217.0,48587.0,360000,0.0,3.5,34614.33,0.106,34614.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1005,1209,south Moravia,41,Muy alto,88958.12,42389.83,173000,0.0,3.5,33770.83,0.0002,33770.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4727,5701,central Bohemia,39,Muy alto,61206.13,43087.17,336000,0.0,4.5,33528.33,0.002,33528.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1804,2185,south Bohemia,41,Alto,46738.75,32612.83,352000,0.0,3.0,33508.33,0.0696,33508.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11328,13924,south Moravia,46,Alto,58281.27,42931.67,463000,0.0,3.33,33488.5,0.0344,33488.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7713,9546,east Bohemia,43,Alto,49344.48,54588.5,286000,0.0,3.17,33344.67,0.0887,33344.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7562,9366,north Moravia,23,Muy alto,71142.43,41926.17,452000,0.0,3.0,33232.5,0.0007,33232.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3286,3977,central Bohemia,23,Alto,54568.95,40882.5,17000,0.0,3.17,33097.83,0.0518,33097.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3344,4043,north Moravia,45,Muy alto,66353.63,44075.5,168000,0.0,3.0,32709.0,0.0105,32709.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9828,12095,central Bohemia,59,Medio,35302.5,34285.33,370000,0.0,4.0,32687.17,0.0177,32687.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10807,13285,north Bohemia,63,Muy alto,67478.1,36546.17,394000,0.0,3.33,32612.17,0.001,32612.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+103,124,east Bohemia,31,Alto,52290.97,39854.67,430000,0.0,3.5,32475.33,0.0221,32475.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6226,7521,north Moravia,38,Muy alto,85394.23,43317.17,467000,0.0,3.17,32179.33,0.0001,32179.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9703,11943,north Moravia,37,Alto,42714.23,36764.0,397000,0.0,3.17,32089.33,0.0168,32089.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3589,4331,central Bohemia,39,Muy alto,67398.43,33822.33,82000,0.0,3.33,31865.17,0.0154,31865.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3906,4710,east Bohemia,37,Muy alto,73960.13,37702.67,407000,0.0,3.17,31738.67,0.0021,31738.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3875,4672,east Bohemia,49,Alto,43030.92,41688.83,450000,0.0,3.0,31410.0,0.048,31410.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5395,6511,east Bohemia,45,Muy alto,58546.4,29984.33,323000,0.0,3.0,31332.17,0.0165,31332.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8073,9973,west Bohemia,53,Muy alto,58912.78,47406.67,486000,0.0,3.67,31178.83,0.0288,31178.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3455,4177,north Bohemia,63,Muy alto,67466.18,36546.17,394000,0.0,3.17,31012.17,0.0012,31012.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7774,9616,north Moravia,36,Muy alto,79990.92,23165.67,250000,0.0,3.5,30734.83,0.0076,30734.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3646,4396,south Moravia,24,Muy alto,74801.6,40096.17,330000,0.0,3.5,30709.17,0.0088,30709.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11231,13803,Prague,51,Medio,37073.7,48363.17,170000,0.0,3.0,30622.83,0.0956,30622.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6922,8356,central Bohemia,29,Muy alto,63161.32,37775.83,407000,0.0,3.5,30355.33,0.005,30355.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5481,6616,east Bohemia,45,Muy alto,62348.12,39465.83,426000,0.0,3.17,30331.5,0.0024,30331.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3387,4095,west Bohemia,24,Muy alto,67356.03,36798.0,397000,0.0,3.5,30104.5,0.0064,30104.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11349,13955,Prague,53,Bajo,25965.0,46670.33,112000,0.0,3.5,30082.83,0.135,30082.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7997,9880,central Bohemia,28,Alto,47313.35,39947.5,431000,0.0,3.67,29898.5,0.0997,29898.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7857,9715,north Moravia,21,Muy alto,80643.52,41284.83,152000,0.0,4.0,29814.0,0.0011,29814.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9201,11329,north Moravia,37,Alto,53637.13,47035.5,23000,0.0,3.33,29802.83,0.0044,29802.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1284,1554,south Moravia,54,Alto,48243.07,29422.83,317000,0.0,3.67,29742.83,0.0231,29742.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2889,3492,central Bohemia,28,Alto,55946.05,40471.17,255000,0.0,3.0,29662.17,0.0038,29662.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8051,9945,Prague,30,Bajo,23073.32,28210.0,304000,0.0,3.17,29543.17,0.0528,29543.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5698,6892,Prague,47,Alto,45889.92,40868.17,77000,0.0,3.67,29484.5,0.0656,29484.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1845,2237,east Bohemia,40,Alto,54554.62,40774.5,0,0.0,3.0,29318.0,0.0385,29318.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1255,1514,north Moravia,41,Bajo,21378.43,37845.17,408000,4598.0,4.17,28975.87,0.2463,28975.87,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9656,11886,south Moravia,57,Muy alto,58413.8,38216.5,26000,0.0,3.67,28839.83,0.0143,28839.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1012,1216,south Moravia,53,Medio,39035.07,26590.5,287000,0.0,3.83,28462.83,0.0175,28462.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7844,9702,Prague,47,Medio,39546.77,34598.5,373000,0.0,3.5,28253.33,0.0486,28253.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10131,12464,Prague,39,Bajo,25458.25,14116.83,152000,0.0,3.33,28191.0,0.1828,28191.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4116,4956,central Bohemia,52,Medio,39905.73,55896.17,83000,0.0,3.0,27892.33,0.2166,27892.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8564,10563,north Moravia,49,Alto,45334.03,41566.5,190000,0.0,3.17,27875.83,0.0125,27875.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7965,9844,south Moravia,53,Alto,51650.53,39324.33,163000,0.0,3.5,27712.17,0.0409,27712.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1254,1513,north Moravia,39,Muy alto,63237.68,31789.67,343000,0.0,3.33,27505.33,0.0136,27505.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3804,4584,central Bohemia,49,Medio,35272.82,34259.33,346000,0.0,3.67,27296.33,0.0317,27296.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7618,9433,north Moravia,53,Muy bajo,14116.15,26226.0,283000,0.0,3.17,27047.17,0.1625,27047.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8519,10510,west Bohemia,53,Alto,54461.05,40908.17,0,0.0,3.83,26873.67,0.0294,26873.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3265,3952,east Bohemia,33,Medio,34129.8,19568.67,211000,0.0,3.0,25552.67,0.1217,25552.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9472,11662,Prague,26,Alto,42570.23,38400.67,230000,0.0,3.5,25508.83,0.0844,25508.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3084,3730,south Moravia,53,Alto,45536.48,38070.33,411000,0.0,3.33,25077.33,0.0565,25077.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+52,61,south Bohemia,50,Bajo,20585.48,27690.83,278000,0.0,3.0,24935.67,0.0727,24935.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9208,11337,west Bohemia,29,Muy bajo,18955.43,24056.5,259000,0.0,4.0,24930.67,0.19,24930.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10063,12376,central Bohemia,39,Medio,41162.65,42143.83,451000,0.0,3.5,24902.17,0.0208,24902.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+263,317,south Moravia,41,Alto,46982.15,34232.0,148000,0.0,3.17,24790.17,0.0296,24790.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3953,4768,Prague,38,Muy alto,73854.05,37884.83,409000,0.0,3.17,24161.02,0.0298,24161.02,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10652,13098,Prague,20,Medio,29570.12,32653.83,306000,0.0,3.0,24081.33,0.0727,24081.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10788,13260,north Moravia,21,Bajo,26289.02,26562.33,286000,0.0,3.67,23499.67,0.2708,23499.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6636,8013,north Moravia,56,Muy alto,91862.87,28223.0,304000,0.0,4.67,23357.0,0.0002,23357.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2486,3001,Prague,40,Medio,33358.25,26345.67,284000,0.0,3.67,22724.67,0.0677,22724.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5194,6272,Prague,56,Alto,44879.53,22334.67,241000,0.0,4.17,22617.0,0.0395,22617.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2612,3152,Prague,62,Medio,38360.12,24477.83,264000,0.0,3.0,22513.67,0.0101,22513.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3959,4776,Prague,24,Medio,34077.32,21156.5,228000,0.0,3.0,22145.5,0.156,22145.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+374,454,north Bohemia,49,Alto,55904.28,24961.17,269000,0.0,3.0,22017.5,0.0014,22017.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2254,2729,Prague,32,Muy alto,60421.73,43017.83,144000,0.0,3.0,21801.83,0.0288,21801.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4052,4882,north Bohemia,20,Medio,39083.92,22896.17,247000,0.0,3.0,21664.33,0.0242,21664.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5650,6829,central Bohemia,35,Alto,43327.62,29320.83,0,0.0,3.5,21588.5,0.023,21588.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+309,376,south Bohemia,25,Bajo,21085.93,20746.83,224000,0.0,3.33,21425.5,0.0752,21425.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10911,13412,Prague,44,Medio,40434.1,27288.83,31000,0.0,3.5,21264.5,0.0143,21264.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1475,1788,Prague,48,Medio,38932.63,23913.5,258000,0.0,3.17,21113.17,0.0337,21113.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1198,1446,north Moravia,44,Medio,37511.37,23145.83,249000,0.0,3.33,21021.17,0.0487,21021.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4471,5393,central Bohemia,43,Medio,38172.33,32816.33,0,0.0,3.33,20996.83,0.022,20996.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7523,9316,south Moravia,40,Muy bajo,19894.62,22352.5,241000,0.0,3.17,20428.83,0.1497,20428.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6738,8130,south Moravia,22,Medio,39274.43,20533.5,221000,0.0,4.0,20373.5,0.0156,20373.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1978,2403,south Moravia,35,Alto,54934.77,37052.17,148000,0.0,3.17,20318.83,0.003,20318.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4415,5322,north Moravia,42,Medio,40497.6,26351.0,118000,0.0,3.5,19805.5,0.0142,19805.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1000,1204,north Moravia,24,Muy alto,59950.1,33960.33,252000,0.0,3.0,19528.67,0.0017,19528.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10728,13190,north Moravia,42,Medio,40408.85,21339.83,91000,0.0,3.0,19479.83,0.0127,19479.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7546,9346,east Bohemia,26,Muy bajo,18925.28,22722.83,106000,0.0,3.17,19478.83,0.0625,19478.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2705,3264,south Moravia,48,Alto,53726.78,32636.5,0,0.0,3.33,18613.17,0.0075,18613.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4475,5397,north Moravia,29,Medio,33235.07,18328.83,197000,0.0,3.0,18605.17,0.0281,18605.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4576,5517,west Bohemia,34,Medio,39989.65,20485.83,221000,0.0,3.33,18498.83,0.0179,18498.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+915,1102,north Moravia,63,Alto,53696.85,42768.5,0,0.0,3.0,18244.0,0.0035,18244.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2456,2966,south Moravia,43,Alto,46068.9,29367.67,0,0.0,3.17,17778.5,0.0249,17778.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+284,344,south Moravia,35,Alto,45421.58,21703.83,31000,0.0,3.17,17523.5,0.0163,17523.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11295,13886,north Moravia,44,Muy alto,92210.22,19875.83,214000,0.0,4.5,17485.5,0.0,17485.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2753,3324,west Bohemia,27,Bajo,25878.92,23856.17,10000,0.0,3.17,17228.0,0.0451,17228.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+10940,13447,east Bohemia,28,Alto,50021.15,26156.0,11000,0.0,3.5,17168.83,0.0052,17168.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3274,3963,north Moravia,24,Bajo,24072.15,24683.83,58000,0.0,3.0,17085.5,0.0396,17085.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6701,8091,east Bohemia,27,Alto,50937.33,12150.0,131000,0.0,3.33,16983.0,0.0554,16983.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6602,7970,north Moravia,31,Medio,32985.53,18591.17,200000,8523.0,3.5,16738.83,0.0185,16738.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8713,10746,south Moravia,27,Medio,35262.67,19125.83,206000,0.0,3.0,16681.0,0.0366,16681.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8505,10492,north Moravia,61,Bajo,27428.6,16544.67,178000,0.0,3.0,16605.5,0.0234,16605.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8628,10639,central Bohemia,44,Medio,28786.8,20138.5,217000,0.0,3.0,16183.33,0.2723,16183.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7401,9173,Prague,53,Medio,37185.85,21922.33,0,0.0,4.17,16180.17,0.0275,16180.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8688,10714,south Moravia,52,Alto,43302.45,19105.67,206000,0.0,3.17,16095.5,0.0042,16095.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6040,7299,Prague,60,Bajo,23880.47,23903.83,163000,0.0,3.17,15878.83,0.0446,15878.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2,2,Prague,53,Alto,43745.27,21922.33,0,0.0,4.17,15830.17,0.0172,15830.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7418,9196,south Bohemia,59,Muy bajo,15891.57,16400.5,177000,0.0,3.33,15745.5,0.107,15745.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5591,6749,central Bohemia,55,Alto,55628.37,24035.83,247000,0.0,3.0,15722.17,0.0025,15722.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1928,2342,north Moravia,50,Medio,35884.13,15613.83,168000,0.0,3.0,15298.33,0.0097,15298.33,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+918,1107,south Moravia,37,Medio,34924.17,28179.67,0,0.0,3.0,14694.0,0.1176,14694.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+509,611,north Bohemia,46,Medio,36747.07,16456.83,177000,6261.0,3.33,14635.5,0.0251,14635.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8330,10287,east Bohemia,36,Alto,48852.03,22877.83,113000,0.0,3.0,14565.5,0.0064,14565.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11327,13923,central Bohemia,19,Muy alto,67076.48,22000.33,104000,0.0,3.0,14078.83,0.0014,14078.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+962,1159,south Moravia,54,Muy bajo,19249.6,11780.17,127000,0.0,3.0,14066.5,0.1162,14066.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6425,7753,west Bohemia,20,Bajo,20587.47,13432.0,145000,0.0,4.17,13662.17,0.0674,13662.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3556,4291,south Moravia,47,Bajo,25582.9,19106.5,53000,0.0,3.17,13553.5,0.0283,13553.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1375,1663,south Bohemia,41,Muy alto,76837.17,21981.83,23000,0.0,3.0,13545.5,0.0002,13545.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6118,7390,Prague,61,Medio,38273.83,12833.33,138000,0.0,3.0,13275.0,0.0138,13275.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7180,8666,central Bohemia,27,Alto,57004.5,29733.83,29000,0.0,3.17,13187.83,0.0051,13187.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+813,976,south Bohemia,43,Medio,39085.67,13166.83,142000,0.0,3.5,13174.17,0.0084,13174.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9034,11126,Prague,33,Alto,45417.42,24404.33,94000,0.0,3.5,13168.67,0.0093,13168.67,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3489,4217,central Bohemia,47,Medio,39804.17,17553.25,68000,0.0,3.0,12895.5,0.0098,12895.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6051,7311,south Moravia,49,Muy bajo,10215.0,11419.17,123000,0.0,3.33,12148.83,0.1675,12148.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9640,11866,Prague,61,Muy alto,92066.9,29631.5,0,0.0,3.0,11978.83,0.0003,11978.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+773,925,south Bohemia,39,Muy alto,65195.72,13968.5,150000,0.0,4.17,11895.5,0.0007,11895.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9897,12181,Prague,37,Medio,30560.13,26554.5,232000,0.0,3.0,11855.5,0.0552,11855.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9263,11405,north Moravia,34,Bajo,26559.58,21439.17,0,0.0,3.0,11828.83,0.0672,11828.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1656,2008,east Bohemia,58,Medio,34792.52,26953.17,0,0.0,3.0,11726.0,0.0381,11726.0,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2694,3251,central Bohemia,36,Muy alto,65688.8,20033.83,89000,0.0,3.33,11268.83,0.0009,11268.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3891,4690,Prague,36,Muy alto,77674.55,17677.83,76000,0.0,3.0,11148.83,0.0001,11148.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11135,13687,north Moravia,39,Alto,49434.57,16758.17,63000,0.0,3.5,10975.5,0.0043,10975.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1259,1520,north Moravia,42,Medio,33584.23,15894.67,145000,1429.0,3.67,10528.83,0.0367,10528.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+11065,13603,central Bohemia,57,Bajo,23010.0,12842.83,138000,0.0,3.33,10062.17,0.0445,10062.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5774,6987,Prague,30,Medio,39955.13,21246.33,178000,0.0,3.5,9945.5,0.0233,9945.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8742,10777,north Moravia,18,Muy bajo,18374.73,16969.33,180000,0.0,3.5,9662.17,0.0818,9662.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4774,5760,south Moravia,50,Alto,58284.28,25745.5,278000,0.0,3.0,9242.17,0.004,9242.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3637,4386,south Moravia,53,Muy alto,64469.87,17307.33,11000,0.0,3.0,8988.83,0.0006,8988.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+679,815,west Bohemia,34,Alto,51838.42,17905.33,47000,0.0,3.17,8828.83,0.0048,8828.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+2607,3146,Prague,50,Muy bajo,19429.1,11590.5,73000,0.0,3.0,8812.17,0.0561,8812.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8645,10662,south Moravia,49,Bajo,27469.67,18823.17,0,0.0,3.0,7755.5,0.0676,7755.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+6792,8200,Prague,54,Medio,33892.67,12775.75,11000,0.0,3.0,7662.17,0.0152,7662.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3752,4527,Prague,35,Muy alto,68785.25,18741.42,86000,0.0,3.0,7412.17,0.002,7412.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+3354,4056,south Moravia,46,Medio,30290.3,11214.67,103000,0.0,3.5,7245.5,0.0157,7245.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+7607,9418,Prague,48,Alto,46788.1,17148.75,0,0.0,3.0,6872.17,0.018,6872.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+4414,5320,west Bohemia,47,Bajo,27252.6,12757.83,4000,0.0,3.0,6655.5,0.0267,6655.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+1866,2264,central Bohemia,55,Medio,39123.37,15917.17,0,1896.0,3.5,6272.17,0.0314,6272.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+8159,10076,west Bohemia,29,Alto,55033.6,12451.83,25000,0.0,3.5,6188.83,0.0009,6188.83,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+9242,11381,south Moravia,19,Medio,33878.42,8784.67,94000,0.0,3.0,5682.17,0.0154,5682.17,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo
+5033,6077,south Moravia,18,Medio,41131.67,7869.0,19000,0.0,3.0,2995.5,0.0036,2995.5,tarjeta_digital,Tarjeta para reemplazar retiros en efectivo

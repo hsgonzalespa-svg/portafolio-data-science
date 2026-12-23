@@ -1,0 +1,23 @@
+{
+  "prestamos_entrenamiento": 682,
+  "prestamos_malos": 76,
+  "auc_cv_por_reg": {
+    "0.01": 0.8657,
+    "0.1": 0.8594,
+    "1.0": 0.8446
+  },
+  "reg_elegido": 0.01,
+  "auc_cv": 0.8657,
+  "coeficientes": {
+    "saldo_prom": -0.522,
+    "saldo_min": -0.9477,
+    "ingreso_prom_mes": 0.02,
+    "cv_ingreso": 0.586,
+    "gasto_prom_mes": 0.2853,
+    "retiros_efectivo_mes": 0.0559,
+    "meses_saldo_negativo": 0.518,
+    "recibe_pension": 0.0,
+    "edad": 0.0192,
+    "desempleo_distrito": -0.0693
+  }
+}

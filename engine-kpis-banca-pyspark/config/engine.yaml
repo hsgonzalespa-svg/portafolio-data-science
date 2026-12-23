@@ -1,0 +1,76 @@
+# Configuración del engine de KPIs. Para cambiar el corte, las reglas de una
+# campaña o los umbrales de calidad no hace falta tocar el código.
+
+corte: "1998-12"            # último mes cerrado que se procesa (AAAA-MM)
+ventana_meses: 6            # meses que miran las variables de comportamiento
+
+rutas:
+  datos_raw: data/raw
+  salida: outputs           # parquet y csv por corte: outputs/<corte>/
+  tablas_dashboard: tablas  # copia en csv del último corte, para Power BI o Looker Studio
+
+spark:
+  app_name: engine-kpis-banca
+  master: "local[*]"
+  driver_memory: 3g
+  shuffle_partitions: 16
+
+# Pasos del engine en orden. Cada archivo .sql crea una vista con el mismo nombre.
+sql:
+  - 01_cuenta_mes
+  - 02_kpi_pasivos_mes
+  - 03_kpi_activos
+  - 04_kpi_canales_mes
+  - 05_kpi_tarjetas_mes
+  - 06_cliente_360
+  - 07_oportunidades
+
+calidad:
+  tolerancia_saldo: 0.01          # diferencia máxima al reconciliar saldos
+  min_conciliacion_saldo: 0.90    # % mínimo de días con movimientos que cuadran (ver docs)
+  detener_si_falla: true
+
+modelo_riesgo:
+  meses_previos: 6                # comportamiento antes del desembolso
+  folds: 5
+  reg_params: [0.01, 0.1, 1.0]
+  semilla: 42
+
+campanas:
+  - nombre: compra_de_deuda
+    producto: Préstamo de consumo (compra de deuda)
+    descripcion: >
+      Clientes que pagan un préstamo en otro banco con una orden permanente y no
+      tienen préstamo con nosotros. La oferta es traer esa deuda con una cuota menor.
+    filtro: >
+      paga_prestamo_otro_banco = 1 AND tiene_prestamo = 0
+      AND meses_saldo_negativo_12m = 0 AND cv_ingreso <= 0.6
+      AND edad BETWEEN 21 AND 65
+    prioridad: monto_prestamo_otro_banco * (1 - prob_riesgo)
+    max_clientes: 300
+    riesgo_max: 0.25
+
+  - nombre: prestamo_preaprobado
+    producto: Préstamo de consumo preaprobado
+    descripcion: >
+      Clientes con saldo alto e ingresos estables, sin préstamo vigente con nosotros
+      ni en otro banco y sin sobregiros en el último año.
+    filtro: >
+      tiene_prestamo = 0 AND paga_prestamo_otro_banco = 0
+      AND segmento_saldo IN ('Alto', 'Muy alto')
+      AND cv_ingreso <= 0.5 AND meses_saldo_negativo_12m = 0
+      AND edad BETWEEN 21 AND 65
+    prioridad: monto_ofertable * (1 - prob_riesgo)
+    max_clientes: 500
+    riesgo_max: 0.20
+
+  - nombre: tarjeta_digital
+    producto: Tarjeta para reemplazar retiros en efectivo
+    descripcion: >
+      Clientes sin tarjeta que retiran efectivo varias veces al mes. La tarjeta baja el
+      costo operativo de la ventanilla y genera comisiones por consumo.
+    filtro: >
+      tiene_tarjeta = 0 AND retiros_efectivo_mes >= 3 AND edad >= 18
+    prioridad: gasto_efectivo_mes
+    max_clientes: 800
+    riesgo_max: 0.30

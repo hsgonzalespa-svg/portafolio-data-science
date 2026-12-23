@@ -1,0 +1,501 @@
+account_id,client_id,region,edad,segmento_saldo,saldo_prom,ingreso_prom_mes,monto_ofertable,monto_prestamo_otro_banco,retiros_efectivo_mes,gasto_efectivo_mes,prob_riesgo,prioridad,campana,producto
+363,441,Prague,39,Muy alto,92720.2,77265.83,834000,0.0,4.33,75615.0,0.0009,833249.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2803,3387,south Moravia,55,Muy alto,86398.97,73324.33,791000,0.0,4.0,68130.0,0.0062,786095.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+4851,5858,east Bohemia,46,Muy alto,59725.03,88180.0,798000,0.0,3.83,71362.83,0.0322,772304.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+4276,5152,east Bohemia,23,Muy alto,85732.6,70534.33,761000,0.0,3.5,59912.17,0.0007,760467.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+4434,5347,north Bohemia,49,Muy alto,78078.57,85973.17,766000,0.0,3.67,77691.0,0.0131,755965.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3402,4113,north Moravia,51,Muy alto,88242.25,81246.33,745000,0.0,3.67,72412.0,0.0008,744404.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1948,2368,south Moravia,55,Muy alto,79206.78,72212.67,753000,0.0,3.5,58804.67,0.0117,744189.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+4131,4974,central Bohemia,36,Muy alto,65439.03,72473.5,747000,0.0,4.17,65981.67,0.0054,742966.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1456,1765,central Bohemia,23,Alto,51089.4,72264.0,780000,0.0,3.33,60053.67,0.0598,733356.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2897,3501,east Bohemia,34,Muy alto,77120.5,88450.67,748000,0.0,3.83,73260.5,0.0282,726906.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3507,4235,central Bohemia,23,Muy alto,70504.78,64464.0,676000,0.0,3.67,61528.83,0.0017,674850.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+8260,10198,west Bohemia,22,Muy alto,85036.6,60704.5,655000,0.0,3.33,54292.83,0.0006,654607.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4743,5722,south Moravia,39,Muy alto,83037.27,60234.83,650000,0.0,3.17,56690.33,0.0012,649220.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1286,1556,south Moravia,48,Muy alto,79686.5,88455.83,649000,0.0,4.33,84060.17,0.0034,646793.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3689,4449,central Bohemia,49,Muy alto,62966.57,60620.0,654000,0.0,3.5,52119.33,0.0374,629540.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+718,861,Prague,42,Muy alto,63210.43,62596.67,649000,0.0,3.5,48038.5,0.0317,628426.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+5868,7100,east Bohemia,37,Muy alto,96651.58,56468.5,609000,0.0,3.0,54503.83,0.0011,608330.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+5228,6317,north Moravia,41,Muy alto,58651.63,54937.83,593000,0.0,5.0,61795.83,0.0072,588730.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1032,1239,central Bohemia,22,Muy alto,78443.47,53912.17,582000,0.0,3.0,47581.0,0.0002,581883.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+266,321,east Bohemia,55,Muy alto,64764.98,53898.0,582000,0.0,2.5,51562.17,0.001,581418.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+10607,13044,east Bohemia,22,Alto,55265.6,54109.67,584000,0.0,3.67,49763.0,0.007,579912.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1935,2351,north Bohemia,33,Muy alto,65980.33,54031.17,583000,0.0,2.5,51689.0,0.007,578919.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+11079,13620,south Bohemia,28,Muy alto,81821.83,53244.83,575000,0.0,3.67,43457.33,0.0021,573792.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3038,3671,central Bohemia,55,Muy alto,76546.02,53306.5,575000,0.0,3.17,48828.0,0.0025,573562.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+82,97,west Bohemia,33,Muy alto,74001.93,53229.67,574000,0.0,3.33,51255.83,0.0054,570900.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+4514,5445,north Moravia,46,Alto,50326.42,53300.0,575000,0.0,2.67,42085.5,0.0085,570112.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3634,4383,south Bohemia,35,Muy alto,75026.2,52553.5,567000,0.0,3.0,45559.0,0.0046,564391.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1132,1359,Prague,47,Muy alto,87318.37,52106.17,562000,0.0,3.5,49606.5,0.0019,560932.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+4375,5273,north Bohemia,39,Muy alto,58793.18,51873.17,560000,0.0,3.67,50119.67,0.0049,557256.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2915,3522,south Moravia,35,Alto,55916.02,51981.5,561000,0.0,3.17,46343.67,0.0072,556960.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+456,548,east Bohemia,61,Alto,51465.83,51816.83,559000,0.0,2.17,49095.5,0.0048,556316.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+4361,5253,north Moravia,52,Muy alto,81101.85,51415.67,555000,0.0,3.33,43261.83,0.0005,554722.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2384,2879,north Bohemia,21,Muy alto,66183.63,51898.17,560000,0.0,2.67,55836.67,0.0168,550592.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1725,2092,north Moravia,53,Alto,43748.38,51859.17,560000,0.0,3.5,54637.33,0.0196,549024.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2003,2433,north Bohemia,34,Alto,57766.45,50880.83,549000,0.0,3.5,49438.83,0.0066,545376.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2170,2626,Prague,58,Muy alto,77313.98,66567.5,544000,0.0,3.17,51969.5,0.0009,543510.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2086,2529,north Moravia,59,Alto,58321.68,50048.83,540000,0.0,2.83,48463.17,0.012,533520.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+574,689,north Moravia,34,Muy alto,71640.9,48693.17,525000,0.0,3.0,37883.33,0.0019,524002.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+66,77,east Bohemia,42,Muy alto,78354.98,48439.17,523000,0.0,2.0,33900.0,0.0022,521849.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+5270,6367,east Bohemia,28,Muy alto,69957.07,48478.17,523000,0.0,4.17,39327.33,0.003,521431.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3311,4003,central Bohemia,49,Muy alto,79237.17,61708.17,521000,0.0,3.0,52089.33,0.004,518916.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+191,231,north Bohemia,57,Muy alto,78538.23,47893.17,517000,0.0,3.0,38911.67,0.0038,515035.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1962,2387,north Moravia,53,Muy alto,81465.55,50345.83,516000,0.0,2.67,37919.67,0.0046,513626.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1757,2129,north Moravia,36,Muy alto,63378.8,47776.17,515000,0.0,3.67,49400.17,0.0055,512167.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4383,5281,north Moravia,57,Muy alto,63931.78,79617.5,559000,0.0,4.17,65734.33,0.1021,501926.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+4626,5574,central Bohemia,28,Muy alto,63147.0,47234.33,510000,0.0,3.17,44445.5,0.0187,500463.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1114,1335,central Bohemia,37,Alto,51200.97,59338.0,520000,0.0,3.0,45755.17,0.0381,500188.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+9422,11596,north Moravia,58,Alto,49214.23,46686.17,500000,0.0,3.67,46123.5,0.0133,493350.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2355,2846,Prague,29,Alto,54540.98,46158.67,498000,0.0,2.33,35035.33,0.0106,492721.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3499,4227,east Bohemia,35,Muy alto,63698.12,45859.67,495000,0.0,3.5,47413.67,0.0103,489901.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+96,114,north Moravia,29,Muy alto,83210.95,48389.5,489000,0.0,3.33,45436.5,0.0007,488657.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+2062,2501,north Moravia,58,Alto,42480.45,46686.17,500000,0.0,3.67,45806.83,0.0252,487400.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2126,2572,Prague,45,Muy alto,70115.07,45289.83,489000,0.0,2.83,40082.5,0.0035,487288.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4086,4923,south Moravia,36,Alto,51685.6,45886.83,495000,0.0,2.83,38975.5,0.0258,482229.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1801,2181,east Bohemia,30,Muy alto,85501.38,58604.5,482000,0.0,4.33,50400.0,0.0015,481277.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1641,1989,east Bohemia,59,Muy alto,72978.08,70141.83,486000,0.0,2.83,60145.5,0.0184,477057.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+8173,10095,central Bohemia,22,Muy alto,63437.93,44243.33,477000,0.0,3.17,41876.33,0.0025,475807.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4470,5392,south Bohemia,43,Muy alto,63067.18,43949.83,474000,0.0,2.67,36312.67,0.0058,471250.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+844,1018,south Moravia,53,Alto,42070.75,50670.83,488000,0.0,2.83,31085.17,0.0369,469992.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1939,2355,central Bohemia,50,Muy alto,89316.25,53826.5,470000,0.0,3.5,50122.17,0.001,469530.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2934,3544,Prague,37,Alto,55816.38,46532.67,502000,0.0,2.83,37903.83,0.0708,466458.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3602,4345,south Bohemia,24,Muy alto,58918.35,42730.5,461000,0.0,2.83,34091.83,0.0046,458879.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3558,4293,central Bohemia,39,Muy alto,73775.8,47388.17,454000,0.0,3.83,43694.5,0.0005,453773.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+8027,9915,east Bohemia,31,Alto,45858.27,42052.83,454000,0.0,3.5,43797.33,0.0094,449732.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+441,531,west Bohemia,22,Muy alto,90348.48,51174.17,443000,0.0,2.5,44758.33,0.0002,442911.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3614,4360,south Bohemia,33,Muy alto,75239.92,45414.0,446000,0.0,2.67,33392.5,0.009,441986.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1485,1799,north Bohemia,39,Muy alto,102784.08,42121.67,442000,0.0,1.33,27978.83,0.0001,441955.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1184,1427,south Bohemia,33,Muy alto,65260.6,40940.17,442000,0.0,2.17,36758.0,0.0026,440850.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+4659,5617,south Moravia,40,Muy alto,75185.43,41009.83,442000,0.0,3.0,35845.33,0.0077,438596.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1408,1707,central Bohemia,47,Muy alto,70375.43,39953.33,431000,0.0,3.0,35347.17,0.0039,429319.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+5481,6616,east Bohemia,45,Muy alto,62348.12,39465.83,426000,0.0,3.17,30331.5,0.0024,424977.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2966,3581,north Bohemia,31,Muy alto,78074.92,54534.0,424000,0.0,2.33,45412.17,0.001,423576.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4255,5128,north Moravia,35,Muy alto,91379.88,38982.5,421000,0.0,2.5,29028.83,0.0002,420915.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+7859,9717,east Bohemia,46,Muy alto,88914.2,39066.17,421000,0.0,2.67,21645.5,0.0013,420452.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+2929,3537,east Bohemia,52,Muy alto,68440.77,39631.5,419000,0.0,2.67,26284.33,0.0004,418832.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3325,4019,central Bohemia,53,Alto,43915.62,39776.83,429000,0.0,3.5,33463.5,0.0245,418489.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3510,4238,north Bohemia,27,Muy alto,77704.92,38075.33,411000,0.0,3.0,47109.5,0.0017,410301.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+3674,4428,north Bohemia,44,Muy alto,84022.53,69355.33,406000,0.0,4.83,56984.33,0.0013,405472.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+4423,5333,north Bohemia,31,Alto,52915.6,43686.5,425000,0.0,3.17,39221.67,0.0552,401540.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2282,2762,west Bohemia,45,Muy alto,101680.02,52526.17,397000,0.0,2.5,36325.0,0.001,396603.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3496,4224,east Bohemia,21,Muy alto,67012.25,36808.83,397000,0.0,3.17,37989.83,0.0047,395134.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+3387,4095,west Bohemia,24,Muy alto,67356.03,36798.0,397000,0.0,3.5,30104.5,0.0064,394459.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+5891,7127,south Moravia,41,Muy alto,115050.75,36510.17,394000,0.0,2.83,32545.5,0.0,394000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+10807,13285,north Bohemia,63,Muy alto,67478.1,36546.17,394000,0.0,3.33,32612.17,0.001,393606.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3455,4177,north Bohemia,63,Muy alto,67466.18,36546.17,394000,0.0,3.17,31012.17,0.0012,393527.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2471,2982,central Bohemia,25,Alto,55116.25,47227.83,392000,0.0,3.33,42167.33,0.0035,390628.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+9703,11943,north Moravia,37,Alto,42714.23,36764.0,397000,0.0,3.17,32089.33,0.0168,390330.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+4349,5240,north Moravia,58,Muy alto,70236.9,35498.67,383000,0.0,2.83,29381.33,0.0042,381391.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1328,1607,central Bohemia,57,Muy alto,67700.95,35206.17,380000,0.0,2.17,34928.5,0.0018,379316.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1218,1470,Prague,56,Muy alto,64212.55,34811.83,375000,0.0,2.5,31689.67,0.0079,372037.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+68,79,north Bohemia,29,Muy alto,76181.55,39986.83,370000,0.0,2.5,31900.0,0.0026,369038.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+596,714,west Bohemia,28,Muy alto,94785.77,34068.08,367000,0.0,1.67,27798.83,0.0001,366963.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1384,1675,north Moravia,58,Muy alto,62826.43,33979.83,366000,0.0,2.33,32875.0,0.0008,365707.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+397,479,central Bohemia,51,Muy alto,84133.17,33863.83,365000,0.0,2.83,32781.83,0.0006,364781.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3839,4627,Prague,56,Muy alto,67548.28,33281.17,359000,0.0,2.83,35269.83,0.0046,357348.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3957,4773,north Bohemia,46,Muy alto,60822.9,33001.5,356000,0.0,2.67,34625.0,0.0035,354754.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3296,3987,north Moravia,38,Muy alto,77153.23,49928.67,355000,0.0,2.83,40579.33,0.0041,353544.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2796,3378,central Bohemia,41,Muy alto,71104.67,44022.33,353000,0.0,2.5,35828.0,0.0017,352399.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+34,42,north Moravia,63,Alto,43807.25,34498.83,354000,0.0,2.83,28554.33,0.0081,351132.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+9833,12102,south Bohemia,30,Alto,55618.05,54400.67,352000,0.0,3.67,47114.5,0.0061,349852.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2977,3595,west Bohemia,33,Muy alto,82463.9,42672.83,350000,0.0,2.17,32578.83,0.001,349650.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2635,3181,west Bohemia,55,Alto,55283.65,32562.83,351000,0.0,3.0,32813.5,0.0053,349139.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+4035,4863,Prague,24,Muy alto,82067.15,32370.0,349000,0.0,2.67,27780.0,0.0001,348965.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+11382,13998,north Moravia,45,Alto,54032.8,33401.33,360000,0.0,2.83,25356.33,0.0321,348444.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4894,5911,south Bohemia,63,Muy alto,87321.2,31692.83,342000,0.0,3.33,28395.5,0.0,342000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+437,526,east Bohemia,34,Muy alto,97938.35,39206.33,342000,0.0,2.33,32182.17,0.0,342000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2444,2951,north Moravia,48,Muy alto,68053.62,31759.0,342000,0.0,2.83,30207.83,0.0012,341589.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+4727,5701,central Bohemia,39,Muy alto,61206.13,43087.17,336000,0.0,4.5,33528.33,0.002,335328.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2877,3477,north Bohemia,33,Muy alto,62091.77,48110.83,328000,0.0,2.33,41928.83,0.0012,327606.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+404,489,north Bohemia,58,Muy alto,85841.9,35079.5,322000,0.0,3.0,31738.17,0.0003,321903.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3782,4560,central Bohemia,35,Muy alto,59152.35,31432.17,319000,0.0,2.17,12241.5,0.0138,314597.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+816,980,east Bohemia,37,Muy alto,94130.47,43855.17,311000,0.0,3.5,37662.17,0.0005,310844.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+544,655,north Bohemia,56,Muy alto,65325.27,28821.5,311000,0.0,2.83,15522.0,0.0019,310409.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+645,774,north Moravia,25,Muy alto,82359.05,73508.5,309000,0.0,3.17,59845.5,0.002,308382.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+485,583,central Bohemia,33,Muy alto,68274.12,53273.0,308000,0.0,2.5,32874.0,0.0069,305874.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3896,4698,east Bohemia,35,Alto,51356.62,37275.83,308000,0.0,2.5,26910.67,0.01,304920.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+5952,7195,east Bohemia,36,Muy alto,63367.72,38254.67,304000,0.0,3.67,26357.33,0.0019,303422.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2242,2715,central Bohemia,41,Alto,45819.52,47117.5,309000,0.0,2.17,29006.0,0.0216,302325.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2782,3359,Prague,53,Alto,47275.37,28197.0,304000,0.0,2.5,23039.5,0.0061,302145.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2458,2968,north Bohemia,36,Alto,47028.25,28080.0,303000,0.0,2.0,26705.17,0.0118,299424.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+498,598,Prague,28,Muy alto,94794.62,27443.83,296000,0.0,2.0,19858.83,0.0,296000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+8132,10046,central Bohemia,52,Muy alto,106337.55,27303.83,294000,0.0,2.0,22308.33,0.0,294000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1867,2265,east Bohemia,21,Muy alto,61620.28,27007.5,291000,0.0,1.83,22695.5,0.001,290709.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+422,508,south Moravia,27,Alto,53341.38,27307.5,294000,0.0,2.0,20635.67,0.015,289590.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4009,4832,south Moravia,41,Muy alto,63026.05,26815.83,289000,0.0,1.83,21125.5,0.0006,288826.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+974,1174,west Bohemia,28,Alto,50841.88,26821.17,289000,0.0,2.17,23332.17,0.0162,284318.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+4478,5402,north Moravia,30,Muy alto,62935.32,26268.67,283000,0.0,2.17,20728.83,0.0005,282858.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+6930,8366,north Bohemia,38,Alto,44210.42,26209.08,283000,0.0,3.0,21158.83,0.0116,279717.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1894,2299,central Bohemia,58,Alto,51353.4,25898.17,279000,0.0,2.0,25462.17,0.0017,278525.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+4078,4915,north Bohemia,35,Muy alto,97995.13,25714.0,277000,0.0,1.83,21195.5,0.0,277000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+95,112,Prague,63,Alto,58288.0,25920.83,279000,0.0,1.83,15012.17,0.0085,276628.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1494,1811,Prague,59,Muy alto,72218.95,25642.5,276000,0.0,2.0,24128.83,0.0012,275668.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+180,219,south Moravia,34,Muy alto,66272.27,25532.83,275000,0.0,2.83,25250.33,0.0005,274862.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1998,2428,Prague,52,Muy alto,64530.68,25423.67,274000,0.0,2.0,18112.17,0.0008,273780.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3538,4270,south Moravia,26,Alto,43591.85,25488.67,275000,0.0,2.0,24225.5,0.0046,273735.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+6872,8295,south Bohemia,47,Alto,49583.33,26842.33,289000,0.0,3.17,30685.17,0.0539,273422.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+3367,4071,Prague,56,Muy alto,89299.73,28158.67,271000,0.0,2.67,26635.5,0.0002,270945.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2224,2693,east Bohemia,22,Muy alto,61402.1,25178.83,271000,0.0,2.0,18700.0,0.0018,270512.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1824,2212,east Bohemia,26,Muy alto,63552.93,26073.67,270000,0.0,2.67,15108.83,0.001,269730.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+374,454,north Bohemia,49,Alto,55904.28,24961.17,269000,0.0,3.0,22017.5,0.0014,268623.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3035,3667,south Bohemia,27,Alto,45574.48,50171.33,270000,0.0,3.0,38330.0,0.0155,265815.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2708,3268,Prague,42,Muy alto,65579.08,24753.0,267000,0.0,1.83,14515.5,0.0051,265638.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1983,2409,south Moravia,34,Alto,48659.13,24639.33,266000,0.0,2.33,17268.83,0.0038,264989.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1147,1380,east Bohemia,45,Alto,45359.05,24558.17,265000,0.0,2.0,20178.83,0.0039,263966.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2375,2870,west Bohemia,39,Muy alto,70675.77,25441.0,264000,0.0,2.0,13185.5,0.0004,263894.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+122,146,west Bohemia,37,Alto,53936.97,24485.5,264000,0.0,2.0,25195.5,0.0011,263709.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+65,76,north Bohemia,31,Alto,43469.35,26639.17,263000,0.0,2.17,16862.17,0.0049,261711.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1515,1836,central Bohemia,54,Alto,47735.15,29621.5,264000,0.0,3.0,26896.0,0.0106,261201.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+253,305,east Bohemia,60,Muy alto,79560.7,24168.17,261000,0.0,2.0,17798.83,0.0001,260973.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+4225,5093,south Moravia,49,Muy alto,75433.75,23962.17,258000,0.0,2.5,22728.83,0.0002,257948.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+307,374,west Bohemia,31,Alto,57055.9,23920.0,258000,0.0,2.0,21462.17,0.0029,257251.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1074,1289,south Moravia,52,Muy alto,89636.03,23845.17,257000,0.0,1.83,17162.17,0.0003,256922.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+1342,1624,central Bohemia,33,Muy alto,58651.78,32613.67,261000,0.0,2.67,23046.17,0.0222,255205.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+67,78,south Bohemia,54,Muy alto,62952.45,44947.5,255000,0.0,4.0,41600.17,0.0038,254031.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2889,3492,central Bohemia,28,Alto,55946.05,40471.17,255000,0.0,3.0,29662.17,0.0038,254031.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3278,3969,central Bohemia,47,Muy alto,60451.77,23532.17,254000,0.0,2.33,19265.5,0.0008,253796.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+255,308,north Moravia,22,Muy alto,58537.65,41347.5,254000,0.0,2.67,24989.0,0.0078,252018.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2762,3335,south Bohemia,31,Muy alto,69918.52,46499.83,254000,0.0,4.0,37808.83,0.0086,251815.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1000,1204,north Moravia,24,Muy alto,59950.1,33960.33,252000,0.0,3.0,19528.67,0.0017,251571.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3675,4429,south Moravia,53,Alto,43953.45,49940.5,257000,0.0,3.17,45066.0,0.0245,250703.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4264,5138,west Bohemia,24,Muy alto,58518.95,23291.67,251000,0.0,2.0,15945.5,0.0012,250698.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+4143,4992,south Moravia,26,Muy alto,67765.15,23323.17,251000,0.0,2.33,24345.5,0.0017,250573.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+329,402,central Bohemia,55,Alto,55243.7,25828.83,250000,0.0,2.0,18335.5,0.0032,249200.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2827,3418,north Moravia,35,Muy alto,72004.78,23129.5,249000,0.0,2.17,20498.83,0.0002,248950.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2132,2578,north Moravia,44,Alto,44238.9,23319.83,251000,0.0,2.17,20245.5,0.0106,248339.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+4283,5159,north Bohemia,34,Muy alto,76668.6,22981.83,248000,0.0,1.67,14228.83,0.0003,247925.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3167,3830,south Bohemia,30,Muy alto,69062.5,23028.5,248000,0.0,1.67,15645.5,0.0003,247925.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3444,4165,south Moravia,43,Muy alto,71269.48,22977.67,248000,0.0,2.0,12445.67,0.0011,247727.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1870,2268,central Bohemia,60,Alto,54037.7,23219.17,250000,0.0,2.0,23925.5,0.0103,247425.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2844,3438,east Bohemia,56,Muy alto,75247.8,22902.75,247000,0.0,2.67,15885.5,0.0015,246629.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1388,1680,west Bohemia,23,Alto,49100.5,22988.33,248000,0.0,1.67,15128.83,0.0175,243660.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1009,1213,Prague,32,Alto,57146.43,47979.83,247000,0.0,2.33,36326.0,0.0154,243196.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1599,1938,south Moravia,59,Alto,54607.73,26991.17,243000,0.0,2.0,14852.17,0.0045,241906.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2466,2977,north Bohemia,35,Muy alto,71037.75,22471.58,241000,0.0,2.0,17545.5,0.0006,240855.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3220,3894,west Bohemia,57,Alto,49030.8,22328.58,241000,0.0,2.17,20945.5,0.0021,240493.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+7944,9820,south Moravia,30,Muy alto,107716.23,22282.0,240000,0.0,2.0,20025.5,0.0,240000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+738,886,north Bohemia,50,Muy alto,63451.47,25292.5,238000,0.0,1.83,19462.17,0.0004,237904.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2450,2958,east Bohemia,23,Muy alto,79900.3,26819.0,237000,0.0,1.83,13428.83,0.0002,236952.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3303,3995,Prague,50,Muy alto,64014.87,22105.5,238000,0.0,2.33,15035.5,0.0048,236857.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1210,1461,west Bohemia,29,Alto,42349.95,21947.17,237000,0.0,2.0,20612.17,0.0045,235933.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1567,1899,central Bohemia,57,Alto,56943.58,23500.83,236000,0.0,1.67,5652.17,0.0043,234985.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+6030,7286,east Bohemia,28,Muy alto,86001.72,21706.75,234000,0.0,2.5,15645.5,0.0,234000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3503,4231,Prague,39,Muy alto,76331.25,21725.17,234000,0.0,1.83,16445.5,0.0002,233953.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2634,3179,east Bohemia,50,Muy alto,72411.13,21693.75,234000,0.0,2.17,11792.17,0.0024,233438.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1452,1761,east Bohemia,50,Muy alto,77161.97,21604.83,233000,0.0,2.17,17528.83,0.0002,232953.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+981,1182,south Moravia,52,Muy alto,91273.68,25016.33,231000,0.0,2.0,18762.17,0.0001,230976.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+285,345,south Bohemia,45,Muy alto,79025.6,21392.58,231000,0.0,2.0,17468.83,0.0001,230976.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+3508,4236,east Bohemia,36,Alto,45414.88,21875.83,236000,0.0,2.5,18195.5,0.0224,230713.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1174,1414,north Moravia,24,Muy alto,69684.22,23729.33,230000,0.0,2.67,18438.83,0.0007,229839.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+184,224,north Moravia,43,Alto,52856.83,21338.5,230000,0.0,2.33,17278.83,0.0022,229494.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3931,4740,west Bohemia,21,Alto,50603.95,21311.33,230000,0.0,2.0,16105.5,0.0032,229264.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3529,4260,central Bohemia,31,Alto,54011.63,21335.17,230000,0.0,2.33,16502.17,0.0042,229034.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3058,3698,east Bohemia,27,Muy alto,59334.47,21139.08,228000,0.0,2.33,22358.83,0.0033,227247.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2137,2584,central Bohemia,54,Alto,41915.82,21219.17,229000,0.0,2.17,17416.67,0.0077,227236.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+716,858,east Bohemia,39,Alto,55414.23,21289.67,229000,0.0,1.83,13058.83,0.008,227168.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3662,4415,central Bohemia,21,Muy alto,69099.72,21017.83,226000,0.0,2.17,14095.5,0.0003,225932.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2159,2613,Prague,21,Alto,43695.58,24746.5,227000,0.0,2.17,12968.83,0.0065,225524.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3459,4181,north Moravia,34,Alto,57308.53,20859.5,225000,0.0,1.83,14045.5,0.0013,224707.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1203,1452,north Moravia,58,Muy alto,80671.18,22341.5,224000,0.0,1.83,14912.17,0.0001,223977.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1746,2118,Prague,28,Muy alto,90865.0,20755.5,224000,0.0,2.5,25312.17,0.0003,223932.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+819,984,south Bohemia,49,Alto,55899.12,20844.5,225000,0.0,1.83,16495.5,0.0049,223897.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1723,2089,north Moravia,31,Alto,51856.67,24429.17,224000,0.0,2.0,12692.17,0.0018,223596.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3785,4563,central Bohemia,27,Muy alto,96379.57,42328.83,223000,0.0,2.5,40338.83,0.0003,222933.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+1763,2137,north Moravia,36,Alto,43095.23,24680.5,225000,0.0,2.17,15152.17,0.0097,222817.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3007,3632,south Bohemia,55,Alto,44197.43,24323.0,227000,0.0,1.67,14378.83,0.0191,222664.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1112,1333,east Bohemia,49,Muy alto,81034.85,20387.17,220000,0.0,1.67,14212.17,0.0001,219978.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1225,1478,central Bohemia,29,Alto,47993.52,20387.17,220000,0.0,1.83,14675.5,0.0022,219516.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2385,2880,south Moravia,46,Muy alto,61408.92,20310.33,219000,0.0,1.83,18762.17,0.0023,218496.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+4253,5126,east Bohemia,33,Muy alto,88333.23,44689.67,218000,0.0,2.33,42990.33,0.0003,217934.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+904,1089,Prague,59,Muy alto,81965.75,20177.08,217000,0.0,1.67,14745.5,0.0001,216978.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+3739,4512,Prague,35,Alto,43871.27,20128.33,217000,0.0,2.5,20572.17,0.0045,216023.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3596,4339,south Moravia,21,Alto,46682.28,20003.75,216000,0.0,2.5,17295.5,0.0024,215481.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3404,4115,north Bohemia,55,Muy alto,61532.53,19943.17,215000,0.0,1.83,15428.83,0.0007,214849.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+11295,13886,north Moravia,44,Muy alto,92210.22,19875.83,214000,0.0,4.5,17485.5,0.0,214000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+885,1066,Prague,58,Muy alto,82721.28,22791.17,214000,0.0,1.83,15445.5,0.0001,213978.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2023,2457,north Moravia,58,Muy alto,76259.82,25484.33,214000,0.0,2.5,11315.5,0.0003,213935.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1777,2154,south Moravia,41,Alto,49234.62,24076.0,215000,0.0,2.33,15745.5,0.005,213925.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+348,425,west Bohemia,50,Alto,56613.92,19809.83,213000,0.0,2.0,17362.17,0.0012,212744.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1951,2372,west Bohemia,27,Muy alto,58542.13,22108.67,213000,0.0,2.5,14885.5,0.002,212574.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1146,1378,north Moravia,57,Muy alto,85132.02,31152.17,212000,0.0,1.83,21572.17,0.0005,211894.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3059,3699,Prague,30,Alto,41673.37,24532.08,213000,0.0,2.0,18432.17,0.006,211722.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4026,4853,south Moravia,59,Alto,46320.7,28654.33,215000,0.0,2.5,15790.5,0.0167,211409.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3617,4364,west Bohemia,21,Muy alto,91880.77,19748.42,211000,0.0,2.33,15972.17,0.0001,210978.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+1160,1396,north Bohemia,52,Alto,46157.77,31221.67,211000,0.0,2.67,22259.17,0.0055,209839.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1121,1345,north Bohemia,30,Muy alto,68845.2,19367.83,209000,0.0,1.83,11095.5,0.0007,208853.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+1087,1305,south Moravia,53,Alto,54218.02,19364.5,209000,0.0,2.17,12128.83,0.0014,208707.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1109,1330,south Moravia,30,Muy alto,58659.62,19414.42,209000,0.0,2.33,18862.17,0.0028,208414.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1404,1700,central Bohemia,49,Muy alto,90071.85,40314.83,208000,0.0,2.5,40008.33,0.0004,207916.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2582,3116,west Bohemia,47,Muy alto,60589.2,23707.67,206000,0.0,2.0,13138.83,0.0041,205155.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+8688,10714,south Moravia,52,Alto,43302.45,19105.67,206000,0.0,3.17,16095.5,0.0042,205134.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1095,1313,south Moravia,28,Alto,45214.17,22829.08,206000,0.0,2.33,16445.5,0.0046,205052.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3968,4787,north Bohemia,36,Muy alto,85912.37,18988.67,205000,0.0,2.0,12445.5,0.0,205000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2079,2521,south Moravia,51,Muy alto,65368.87,18856.5,203000,0.0,2.5,16612.17,0.0008,202837.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2875,3475,south Bohemia,41,Alto,48296.0,18800.17,203000,0.0,2.33,15978.83,0.003,202391.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1518,1841,north Moravia,45,Muy alto,93806.55,18728.67,202000,0.0,2.33,13628.83,0.0,202000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+41,49,north Moravia,39,Muy alto,74471.12,18733.0,202000,0.0,2.33,11495.5,0.0002,201959.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3754,4529,north Bohemia,22,Muy alto,65729.58,32041.17,202000,0.0,2.67,18125.5,0.0039,201212.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1910,2320,south Moravia,47,Muy alto,77299.5,21524.83,201000,0.0,1.17,4862.17,0.0001,200979.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+3901,4704,central Bohemia,43,Muy alto,58969.68,18645.17,201000,0.0,2.67,17928.83,0.0006,200879.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3546,4280,south Moravia,54,Muy alto,68298.33,24130.17,200000,0.0,2.17,14612.17,0.0005,199900.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1752,2124,north Moravia,49,Alto,51284.03,18527.17,200000,0.0,1.83,13368.83,0.0017,199660.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1182,1424,central Bohemia,46,Alto,43704.07,18729.17,202000,0.0,2.83,19387.33,0.0138,199212.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1610,1952,east Bohemia,27,Muy alto,104543.23,39320.75,199000,0.0,2.5,30938.83,0.0001,198980.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+170,206,south Moravia,35,Alto,55051.22,18488.17,199000,0.0,2.17,17495.5,0.0012,198761.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1204,1453,west Bohemia,32,Muy alto,71668.95,25586.17,198000,0.0,1.83,13745.5,0.0002,197960.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1970,2395,central Bohemia,45,Muy alto,76488.05,24308.92,198000,0.0,2.0,12582.17,0.0005,197901.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2638,3184,central Bohemia,39,Muy alto,72980.1,21754.42,198000,0.0,2.0,12358.83,0.0007,197861.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2266,2743,east Bohemia,59,Alto,54979.17,18390.67,198000,0.0,2.33,15545.5,0.0018,197643.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2501,3019,west Bohemia,29,Muy alto,89421.88,20064.5,197000,0.0,1.83,14512.17,0.0001,196980.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1922,2332,south Moravia,49,Muy alto,84290.25,18065.67,195000,0.0,1.83,20028.83,0.0003,194941.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1750,2122,Prague,28,Muy alto,90367.23,31484.83,195000,0.0,1.17,17378.83,0.0006,194883.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+775,927,Prague,24,Muy alto,61939.22,21976.5,195000,0.0,2.0,13912.17,0.0008,194844.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2195,2657,north Moravia,50,Muy alto,90864.85,18041.83,194000,0.0,2.0,15878.83,0.0,194000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2745,3313,south Moravia,52,Alto,46506.3,22029.42,199000,0.0,2.33,5465.5,0.0257,193885.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+830,999,north Moravia,32,Alto,55646.28,18008.25,194000,0.0,2.0,15428.83,0.0008,193844.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+32,40,central Bohemia,41,Muy alto,65624.82,17927.0,193000,0.0,2.5,10812.17,0.0005,192903.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3277,3967,north Bohemia,38,Alto,42880.57,18041.83,194000,0.0,2.5,16255.5,0.0084,192370.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3466,4189,south Moravia,57,Muy alto,72015.55,26055.17,191000,0.0,2.17,15312.17,0.0004,190923.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1919,2329,south Bohemia,25,Muy alto,100759.23,32750.58,190000,0.0,1.5,22728.83,0.0001,189981.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2189,2650,north Moravia,23,Muy alto,59229.12,22513.83,190000,0.0,2.0,15425.5,0.001,189810.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1779,2156,north Bohemia,32,Muy alto,90004.43,27627.17,189000,0.0,2.5,25145.5,0.0001,188981.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+4448,5366,south Moravia,27,Muy alto,66981.95,17566.67,189000,0.0,2.83,15587.33,0.0008,188848.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3227,3903,Prague,50,Muy alto,67458.15,26704.17,189000,0.0,2.5,8162.17,0.0043,188187.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+3791,4571,Prague,31,Alto,43607.5,29986.67,191000,0.0,2.83,17268.17,0.0169,187772.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+8564,10563,north Moravia,49,Alto,45334.03,41566.5,190000,0.0,3.17,27875.83,0.0125,187625.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3789,4569,central Bohemia,27,Muy alto,70700.63,55007.67,189000,0.0,3.67,40543.67,0.0137,186410.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+2093,2536,south Moravia,37,Alto,48213.77,17373.5,187000,0.0,1.83,14595.5,0.0038,186289.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2904,3510,central Bohemia,59,Alto,57058.87,17341.5,187000,0.0,2.33,12864.83,0.0052,186027.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+50,59,Prague,41,Muy alto,69487.07,17874.17,183000,0.0,2.17,4378.83,0.0014,182743.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3343,4042,Prague,59,Alto,51119.58,24474.67,184000,0.0,2.33,11022.17,0.0077,182583.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1352,1639,Prague,39,Alto,56469.18,26866.67,183000,0.0,2.33,17002.17,0.0038,182304.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+4343,5233,west Bohemia,31,Muy alto,81630.95,16905.5,182000,0.0,1.67,11712.17,0.0,182000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2069,2508,north Moravia,33,Alto,47208.9,18670.17,184000,0.0,1.67,7432.17,0.0109,181994.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2611,3151,Prague,47,Muy alto,68539.03,16838.17,181000,0.0,2.0,17245.5,0.0002,180963.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+5215,6301,south Moravia,49,Muy alto,67348.92,16777.58,181000,0.0,3.0,9405.5,0.0009,180837.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+2652,3199,Prague,41,Alto,43925.1,22930.75,185000,0.0,2.0,9648.83,0.0242,180523.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1999,2429,north Moravia,25,Alto,45755.53,25705.33,181000,0.0,2.0,21125.5,0.0053,180040.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+228,274,central Bohemia,28,Alto,57837.55,23402.17,182000,0.0,1.5,18145.5,0.012,179816.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1378,1668,south Moravia,49,Muy alto,98712.4,26453.83,179000,0.0,1.83,21578.83,0.0001,178982.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+1952,2373,north Moravia,44,Alto,44893.33,16761.67,181000,0.0,2.33,12172.17,0.014,178466.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+227,273,west Bohemia,26,Muy alto,59494.93,48416.33,185000,0.0,2.33,35314.17,0.0381,177951.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3487,4215,north Bohemia,46,Muy alto,72911.25,17590.17,178000,0.0,2.17,5898.83,0.0004,177928.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2054,2493,Prague,36,Alto,51912.07,21560.5,179000,0.0,1.67,9545.5,0.0079,177585.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+1180,1421,south Bohemia,42,Muy alto,73569.62,16473.17,177000,0.0,2.33,10788.83,0.0002,176964.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3850,4641,central Bohemia,40,Muy alto,73349.12,23244.17,177000,0.0,2.17,9382.17,0.0016,176716.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+782,935,east Bohemia,52,Alto,53613.05,26642.42,176000,0.0,2.83,22015.5,0.0023,175595.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3836,4623,north Moravia,31,Muy alto,63318.65,25125.75,175000,0.0,2.5,16145.5,0.0021,174632.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1634,1980,north Moravia,39,Muy alto,87885.6,16088.5,173000,0.0,2.0,10662.17,0.0001,172982.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+1005,1209,south Moravia,41,Muy alto,88958.12,42389.83,173000,0.0,3.5,33770.83,0.0002,172965.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2818,3405,north Bohemia,49,Muy alto,64897.68,45873.83,173000,0.0,2.83,29187.67,0.0018,172688.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1482,1795,north Bohemia,38,Alto,51709.67,24999.0,173000,0.0,1.83,15028.83,0.0027,172532.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+4259,5133,south Moravia,39,Muy alto,66474.48,47785.83,173000,0.0,3.67,37385.0,0.0029,172498.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1037,1244,Prague,34,Alto,57925.05,19557.5,172000,0.0,1.83,13178.83,0.0007,171879.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2037,2473,south Bohemia,22,Alto,49343.97,18524.0,172000,0.0,2.33,4998.83,0.0068,170830.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3199,3868,south Moravia,36,Alto,54287.83,21139.17,171000,0.0,2.5,18200.0,0.0012,170794.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+660,791,north Moravia,48,Muy alto,62175.08,19967.42,171000,0.0,2.0,3312.17,0.0059,169991.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+3497,4225,north Moravia,21,Muy alto,64548.73,21173.67,170000,0.0,2.33,8875.5,0.0006,169898.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3391,4100,north Moravia,43,Muy alto,61486.67,18395.0,169000,0.0,1.17,3328.83,0.0021,168645.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+1984,2410,north Moravia,25,Muy alto,59052.38,15738.17,169000,0.0,2.67,8018.83,0.0023,168611.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+5372,6485,east Bohemia,36,Muy alto,78483.27,15543.17,167000,0.0,2.17,11396.67,0.0009,166849.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+641,769,north Bohemia,21,Alto,47526.65,26625.08,167000,0.0,2.0,23365.5,0.0021,166649.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+2795,3376,central Bohemia,53,Alto,57493.35,21247.42,167000,0.0,2.5,10888.83,0.0038,166365.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3379,4086,south Moravia,57,Alto,42706.0,15464.5,167000,0.0,1.83,10995.5,0.0038,166365.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3778,4555,east Bohemia,38,Muy alto,93122.28,25531.17,166000,0.0,2.0,18142.17,0.0,166000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3948,4763,Prague,54,Muy alto,70006.37,16347.5,165000,0.0,1.5,5775.5,0.0007,164884.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+820,986,north Moravia,43,Alto,54893.78,16170.75,167000,0.0,2.0,3968.83,0.0136,164728.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1281,1550,central Bohemia,52,Muy alto,88099.13,15228.5,164000,0.0,2.33,11045.5,0.0001,163983.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1151,1384,north Bohemia,45,Muy alto,104310.73,26016.17,163000,0.0,2.0,22795.5,0.0,163000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1392,1685,south Moravia,54,Muy alto,88296.28,25293.83,162000,0.0,2.5,20778.83,0.0001,161983.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+593,711,east Bohemia,35,Muy alto,71747.8,15034.5,162000,0.0,2.33,13028.83,0.0005,161919.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2009,2440,south Bohemia,63,Muy alto,60347.83,25071.5,162000,0.0,2.0,20285.5,0.0009,161854.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1991,2419,Prague,44,Muy alto,60220.28,24612.17,162000,0.0,2.33,7995.5,0.0061,161011.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3683,4440,north Bohemia,50,Alto,57631.65,25378.17,161000,0.0,2.33,22458.83,0.0006,160903.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1798,2178,east Bohemia,59,Alto,51694.0,24117.83,166000,0.0,2.0,8635.5,0.0332,160488.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3837,4624,east Bohemia,32,Alto,45346.42,14924.0,161000,0.0,2.83,18388.5,0.0048,160227.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3527,4258,east Bohemia,32,Alto,43273.85,26674.83,165000,0.0,1.67,16062.17,0.0311,159868.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1287,1557,north Bohemia,39,Alto,51462.03,23649.83,160000,0.0,2.67,17973.83,0.0032,159488.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2817,3404,south Moravia,58,Muy alto,69900.03,14811.33,159000,0.0,1.83,11562.17,0.0001,158984.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+3480,4207,south Moravia,60,Alto,52467.63,14757.17,159000,0.0,2.0,11012.17,0.0017,158729.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+3917,4723,Prague,57,Alto,42199.05,22819.33,161000,0.0,1.67,9745.5,0.0173,158214.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+97,116,north Moravia,56,Alto,46005.23,19422.0,158000,0.0,2.33,11945.5,0.0034,157462.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2764,3337,south Moravia,46,Muy alto,71109.65,17968.5,157000,0.0,1.67,6608.83,0.0005,156921.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4368,5263,Prague,36,Alto,50929.72,14459.33,156000,0.0,2.0,15720.0,0.006,155064.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1016,1220,north Bohemia,45,Muy alto,104036.25,23000.17,154000,0.0,1.67,10428.83,0.0,154000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1963,2388,east Bohemia,27,Muy alto,80816.35,24882.0,154000,0.0,2.0,19758.83,0.0001,153984.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+949,1145,south Moravia,30,Alto,54223.38,14301.17,154000,0.0,2.67,16850.83,0.0014,153784.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+11359,13968,south Moravia,30,Muy alto,67130.38,29265.17,153000,0.0,3.0,22945.5,0.0024,152632.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+6363,7683,north Moravia,52,Muy alto,75234.2,14130.0,152000,0.0,2.17,7062.17,0.0003,151954.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+7857,9715,north Moravia,21,Muy alto,80643.52,41284.83,152000,0.0,4.0,29814.0,0.0011,151832.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3586,4328,south Moravia,22,Muy alto,69640.18,14030.17,151000,0.0,1.67,9612.17,0.0002,150969.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+773,925,south Bohemia,39,Muy alto,65195.72,13968.5,150000,0.0,4.17,11895.5,0.0007,149895.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1537,1863,south Moravia,46,Alto,55468.47,14020.5,151000,0.0,1.83,5442.17,0.0081,149776.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+4352,5243,central Bohemia,28,Alto,58121.23,26291.5,150000,0.0,1.83,21945.5,0.0074,148890.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3612,4358,north Moravia,56,Muy alto,68805.72,16013.83,148000,0.0,2.5,5635.5,0.0004,147940.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3485,4212,south Moravia,53,Alto,42272.02,15144.17,149000,0.0,2.33,8112.17,0.0077,147852.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+1978,2403,south Moravia,35,Alto,54934.77,37052.17,148000,0.0,3.17,20318.83,0.003,147556.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+755,905,north Bohemia,58,Alto,48496.25,26736.67,148000,0.0,2.33,18962.17,0.0063,147067.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2905,3511,north Moravia,35,Muy alto,62018.4,13687.92,147000,0.0,2.33,13522.17,0.0004,146941.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2864,3461,south Moravia,40,Alto,45987.3,16680.58,148000,0.0,2.0,4255.5,0.0089,146682.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1305,1579,south Moravia,35,Muy alto,104513.62,13525.5,146000,0.0,2.17,12028.83,0.0,146000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3672,4426,west Bohemia,29,Muy alto,85303.8,21391.5,145000,0.0,1.83,9545.5,0.0002,144971.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+776,928,south Moravia,47,Muy alto,80788.18,21077.33,145000,0.0,1.83,14695.5,0.0002,144971.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2146,2596,west Bohemia,37,Alto,52009.55,21478.17,145000,0.0,2.33,14712.17,0.006,144130.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+8,10,south Moravia,55,Muy alto,60036.92,22214.5,145000,0.0,2.0,6295.5,0.0065,144057.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3779,4556,north Moravia,28,Alto,53843.55,13904.33,144000,0.0,1.67,5028.83,0.0028,143596.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1767,2142,south Bohemia,57,Alto,43954.83,20892.17,144000,0.0,2.17,12565.5,0.0051,143265.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+4526,5460,south Moravia,37,Alto,56238.42,13512.5,145000,0.0,1.5,8778.83,0.0131,143100.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1035,1242,north Moravia,54,Alto,51699.97,20605.0,143000,0.0,2.17,10945.5,0.0013,142814.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+3204,3874,south Moravia,56,Alto,56143.32,13252.5,143000,0.0,2.17,10462.17,0.0014,142799.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2831,3422,Prague,47,Muy alto,67211.0,25213.5,143000,0.0,2.5,21508.83,0.002,142714.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1486,1800,south Moravia,55,Alto,50394.53,25357.5,144000,0.0,1.83,13378.83,0.009,142704.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3659,4411,south Moravia,48,Muy alto,70352.83,18869.5,143000,0.0,1.83,2965.5,0.0027,142613.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+59,68,east Bohemia,52,Muy alto,73294.15,15473.17,142000,0.0,2.5,8018.83,0.0002,141971.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3636,4385,south Bohemia,26,Muy alto,59948.37,13305.0,142000,0.0,1.67,2562.17,0.0021,141701.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2998,3620,south Bohemia,61,Alto,45159.0,24000.17,145000,0.0,2.17,22508.83,0.0235,141592.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+137,164,north Moravia,36,Alto,41829.47,25143.08,146000,0.0,1.83,16345.5,0.0336,141094.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3697,4458,east Bohemia,48,Alto,45429.53,14155.92,142000,0.0,1.67,2752.17,0.0072,140977.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+590,708,east Bohemia,21,Alto,44692.57,13095.33,141000,0.0,2.0,10278.83,0.0025,140647.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1042,1250,east Bohemia,46,Alto,50376.78,13048.83,140000,0.0,2.83,14995.5,0.0042,139412.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+651,781,north Moravia,53,Muy alto,89444.02,21797.75,139000,0.0,2.67,23015.5,0.0007,138902.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+3315,4007,west Bohemia,50,Muy alto,96164.1,12865.67,138000,0.0,2.17,10508.83,0.0,138000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3505,4233,east Bohemia,60,Muy alto,76338.28,25589.42,138000,0.0,2.5,18955.5,0.0002,137972.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+523,629,Prague,22,Muy alto,65735.72,12827.83,138000,0.0,1.83,10412.17,0.0003,137958.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3861,4654,central Bohemia,48,Muy alto,68707.32,26793.0,137000,0.0,1.67,17395.5,0.0003,136958.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+1780,2157,Prague,53,Muy alto,95154.53,30698.83,136000,0.0,1.67,21012.17,0.0,136000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1297,1569,north Moravia,42,Muy alto,76767.55,22220.25,136000,0.0,2.33,9372.17,0.0002,135972.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3795,4575,north Bohemia,34,Muy alto,58760.95,20702.5,136000,0.0,2.0,10455.5,0.0024,135673.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+33,41,west Bohemia,30,Muy alto,94858.58,25554.83,135000,0.0,1.83,19878.83,0.0,135000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4092,4929,north Moravia,55,Muy alto,71739.32,12558.0,135000,0.0,2.17,7755.5,0.0003,134959.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1036,1243,central Bohemia,24,Muy alto,63680.7,26178.83,135000,0.0,1.83,17278.83,0.0015,134797.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1192,1438,west Bohemia,35,Alto,48258.92,12578.5,135000,0.0,1.83,12412.17,0.0018,134757.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2386,2881,central Bohemia,31,Muy alto,77086.35,19276.83,134000,0.0,2.5,14095.5,0.0003,133959.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2689,3245,north Moravia,46,Alto,44333.07,21548.5,134000,0.0,1.67,12195.5,0.0028,133624.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2532,3056,north Bohemia,39,Alto,42430.35,53045.5,136000,0.0,2.5,44985.83,0.0199,133293.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+839,1011,south Bohemia,59,Alto,42513.38,26598.0,134000,0.0,1.83,16462.17,0.0075,132995.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1768,2144,south Bohemia,38,Alto,50348.15,12402.0,133000,0.0,2.33,11625.5,0.0015,132800.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2834,3425,north Moravia,28,Alto,44718.53,20712.17,133000,0.0,1.83,14062.17,0.0034,132547.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+866,1044,central Bohemia,27,Alto,50122.75,13947.67,133000,0.0,2.0,5878.83,0.0034,132547.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3206,3877,north Bohemia,42,Alto,48709.63,20452.17,133000,0.0,2.5,13608.83,0.0035,132534.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3154,3814,Prague,53,Muy alto,61242.02,24294.83,132000,0.0,2.17,14425.5,0.0012,131841.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3696,4457,Prague,55,Alto,48886.05,24242.83,132000,0.0,1.83,19362.17,0.0024,131683.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2867,3465,west Bohemia,56,Muy alto,97155.33,37238.0,131000,0.0,1.33,23362.17,0.0001,130986.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+878,1057,east Bohemia,59,Alto,44713.7,25367.33,132000,0.0,3.0,18333.67,0.0116,130468.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3377,4083,north Moravia,30,Alto,42539.55,22932.0,131000,0.0,2.0,14745.5,0.0067,130122.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1902,2310,east Bohemia,59,Alto,45881.03,12173.5,131000,0.0,1.33,3774.33,0.0071,130069.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+5878,7112,north Moravia,37,Muy alto,70932.22,12090.83,130000,0.0,2.0,6175.5,0.0003,129961.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+468,562,east Bohemia,23,Muy alto,86453.17,24570.0,130000,0.0,1.83,21145.5,0.0003,129961.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4161,5016,Prague,52,Muy alto,66006.62,12101.83,130000,0.0,2.17,7995.5,0.0009,129883.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+5574,6731,central Bohemia,55,Muy alto,61342.83,51685.83,130000,0.0,3.33,39058.33,0.0014,129818.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3938,4749,south Moravia,50,Alto,51834.12,24953.5,130000,0.0,1.83,16795.5,0.0033,129571.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+232,280,east Bohemia,29,Alto,54624.17,24204.83,130000,0.0,2.0,11855.5,0.0048,129376.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3999,4821,north Bohemia,59,Muy alto,91989.58,27965.42,129000,0.0,1.33,17305.5,0.0002,128974.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2911,3518,north Bohemia,43,Alto,49164.88,14065.33,129000,0.0,1.33,1505.5,0.0033,128574.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+772,924,east Bohemia,45,Muy alto,66892.75,26009.83,128000,0.0,2.5,19495.5,0.0005,127936.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3323,4016,central Bohemia,27,Alto,57225.87,23583.08,128000,0.0,2.17,15075.5,0.005,127360.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2008,2438,east Bohemia,52,Muy alto,88519.33,13476.67,126000,0.0,2.33,8505.5,0.0,126000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+704,844,south Moravia,53,Alto,54105.27,18933.5,127000,0.0,2.0,9318.83,0.0165,124904.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4454,5374,south Moravia,51,Alto,54589.45,11654.75,125000,0.0,2.33,7462.17,0.0015,124812.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2676,3231,north Moravia,37,Alto,44453.23,16534.92,124000,0.0,1.83,8662.17,0.0041,123491.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3151,3811,central Bohemia,46,Muy alto,100129.98,12648.83,123000,0.0,1.33,3662.17,0.0,123000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1934,2349,east Bohemia,30,Muy alto,84713.17,16064.83,122000,0.0,1.67,6782.17,0.0002,121975.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1611,1954,north Moravia,46,Muy alto,58729.62,12688.0,122000,0.0,1.5,6178.83,0.0007,121914.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+278,335,north Moravia,31,Muy alto,71125.62,22478.17,121000,0.0,1.83,14345.5,0.0002,120975.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1129,1355,north Bohemia,22,Alto,53425.95,26638.17,121000,0.0,2.5,17112.17,0.0041,120503.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+5357,6468,north Moravia,54,Muy alto,75104.37,11163.83,120000,0.0,1.83,6708.83,0.0001,119988.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1519,1842,central Bohemia,55,Muy alto,74625.58,22630.83,120000,0.0,1.83,17262.17,0.0001,119988.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3808,4589,north Bohemia,22,Alto,57297.97,17708.0,120000,0.0,2.17,5802.17,0.0031,119628.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1513,1833,west Bohemia,32,Muy alto,71278.48,16492.67,119000,0.0,1.67,5678.83,0.0002,118976.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+11042,13576,north Moravia,24,Alto,42462.4,39206.83,119000,0.0,3.17,26487.33,0.0108,117714.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3970,4789,west Bohemia,58,Alto,43756.6,41334.5,123000,0.0,3.17,32513.17,0.0438,117612.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3767,4543,Prague,57,Alto,49160.48,13949.83,118000,0.0,1.33,2528.83,0.0038,117551.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2057,2496,Prague,26,Alto,47067.7,22796.5,117000,0.0,2.33,18295.5,0.0035,116590.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1294,1565,north Moravia,38,Alto,48640.32,15639.0,118000,0.0,1.67,9035.5,0.0184,115828.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+392,473,Prague,59,Alto,51784.87,15488.17,116000,0.0,1.67,4472.17,0.0038,115559.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3134,3790,east Bohemia,62,Alto,56066.35,21613.58,115000,0.0,2.33,12808.83,0.0026,114701.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1653,2004,Prague,24,Alto,52860.72,26249.17,115000,0.0,1.83,19012.17,0.0036,114586.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+3899,4701,west Bohemia,57,Alto,44501.67,20895.33,115000,0.0,1.83,17228.83,0.0037,114574.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1324,1601,east Bohemia,29,Alto,54857.68,19774.08,114000,0.0,2.33,15695.5,0.0018,113794.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3628,4376,north Moravia,44,Alto,48065.57,16571.75,114000,0.0,2.0,11795.5,0.0024,113726.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2701,3259,north Moravia,48,Alto,45404.87,12207.33,114000,0.0,1.17,1508.83,0.0056,113361.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+8330,10287,east Bohemia,36,Alto,48852.03,22877.83,113000,0.0,3.0,14565.5,0.0064,112276.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2681,3236,west Bohemia,38,Muy alto,74248.77,25932.83,112000,0.0,2.17,19445.5,0.0002,111977.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1058,1271,east Bohemia,63,Alto,53792.88,26303.33,112000,0.0,1.83,15412.17,0.0041,111540.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+9337,11497,west Bohemia,39,Alto,44601.25,10400.0,112000,0.0,2.83,10281.17,0.0159,110219.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1540,1867,Prague,54,Muy alto,90772.53,25290.5,109000,0.0,2.17,16112.17,0.0001,108989.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+172,208,central Bohemia,58,Alto,57109.6,24254.83,109000,0.0,2.33,16422.17,0.0033,108640.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+3653,4404,west Bohemia,47,Muy alto,60288.5,23898.33,109000,0.0,2.67,11018.83,0.0042,108542.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+424,510,central Bohemia,22,Alto,44635.25,25407.5,109000,0.0,2.0,17325.5,0.005,108455.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2306,2790,north Bohemia,23,Alto,42748.18,14086.5,109000,0.0,2.5,5595.5,0.0059,108356.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+2030,2465,east Bohemia,25,Alto,53784.12,24422.67,108000,0.0,2.5,16145.5,0.0016,107827.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3332,4029,south Bohemia,31,Alto,47838.75,10126.83,109000,0.0,2.0,3128.83,0.0169,107157.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+1410,1709,north Moravia,46,Muy alto,78443.82,22527.83,105000,0.0,2.5,16745.5,0.0001,104989.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+196,238,central Bohemia,37,Muy alto,74745.92,14017.17,105000,0.0,1.83,5362.17,0.0002,104979.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2430,2936,central Bohemia,53,Alto,54194.0,9784.67,105000,0.0,2.17,6538.83,0.0013,104863.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+898,1081,north Moravia,28,Alto,43182.97,19420.92,105000,0.0,2.17,12782.17,0.0082,104139.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2695,3253,south Bohemia,52,Muy alto,82685.6,22539.83,102000,0.0,2.0,13608.83,0.0001,101989.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2250,2724,north Bohemia,23,Muy alto,83234.58,23424.92,102000,0.0,1.83,14328.83,0.0002,101979.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3000,3623,west Bohemia,33,Alto,57296.27,9497.0,102000,0.0,1.83,4078.83,0.0024,101755.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+4424,5334,east Bohemia,63,Muy alto,64322.75,9406.5,101000,0.0,1.83,3612.17,0.0006,100939.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+57,66,Prague,47,Alto,56174.7,23083.67,101000,0.0,2.5,16862.17,0.0037,100626.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1273,1536,north Bohemia,31,Muy alto,65664.2,22192.08,100000,0.0,2.0,16765.5,0.0005,99950.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+381,461,north Moravia,28,Alto,43232.5,9293.17,100000,0.0,2.17,6485.5,0.0072,99280.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2436,2942,north Moravia,32,Muy alto,76658.97,9251.67,99000,0.0,2.17,7385.5,0.0001,98990.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+3776,4553,Prague,53,Muy alto,69714.35,25033.67,99000,0.0,2.17,16412.17,0.0015,98851.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3071,3713,north Bohemia,54,Alto,53515.48,26288.17,99000,0.0,2.0,13088.83,0.0035,98653.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1223,1476,north Moravia,28,Alto,49416.92,13910.0,99000,0.0,2.33,4262.17,0.0047,98534.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+3149,3808,south Moravia,55,Alto,44305.72,9148.83,98000,0.0,1.83,7032.17,0.0036,97647.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+534,643,Prague,49,Alto,42313.48,15056.17,99000,0.0,2.5,8408.83,0.0139,97623.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+604,723,central Bohemia,41,Alto,43636.15,9113.0,98000,0.0,2.5,6928.83,0.0058,97431.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2863,3459,south Bohemia,34,Alto,41979.45,12256.33,98000,0.0,1.83,2715.5,0.0059,97421.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1552,1883,south Bohemia,37,Muy alto,63599.03,26609.83,97000,0.0,2.17,20212.17,0.0025,96757.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2775,3350,west Bohemia,48,Alto,50443.3,38117.83,98000,0.0,2.33,22287.83,0.0183,96206.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1709,2074,west Bohemia,37,Muy alto,66876.95,19624.83,95000,0.0,1.83,10122.17,0.0019,94819.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+2602,3139,east Bohemia,42,Alto,47239.67,13267.5,95000,0.0,2.33,3995.5,0.0061,94420.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1636,1982,south Moravia,21,Muy alto,61094.4,25252.5,94000,0.0,2.67,21698.83,0.0007,93934.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2547,3075,north Moravia,57,Muy alto,75258.42,27094.17,94000,0.0,1.5,10462.17,0.0014,93868.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2483,2998,Prague,37,Alto,44000.45,25516.83,95000,0.0,2.5,13712.17,0.0133,93736.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+4150,5002,south Moravia,21,Alto,49423.02,18796.83,94000,0.0,1.67,8445.5,0.0049,93539.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+9034,11126,Prague,33,Alto,45417.42,24404.33,94000,0.0,3.5,13168.67,0.0093,93125.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3745,4518,central Bohemia,46,Muy alto,72524.38,46912.83,93000,0.0,2.83,41965.33,0.0011,92897.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+2632,3177,west Bohemia,60,Alto,56177.55,15452.67,93000,0.0,2.33,9245.5,0.0026,92758.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+189,229,north Moravia,29,Alto,53351.1,22771.67,93000,0.0,2.33,9892.17,0.0029,92730.3,prestamo_preaprobado,Préstamo de consumo preaprobado
+1063,1276,north Moravia,56,Muy alto,83526.8,8590.83,92000,0.0,2.17,7778.83,0.0001,91990.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+2541,3067,south Moravia,46,Alto,53906.58,14614.17,92000,0.0,2.33,5235.5,0.0021,91806.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+3818,4601,north Moravia,63,Alto,53790.57,20546.5,92000,0.0,2.0,5488.83,0.0037,91659.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+1050,1260,south Moravia,53,Muy alto,80200.28,27426.83,91000,0.0,2.33,16816.67,0.0001,90990.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+2026,2461,south Moravia,31,Muy alto,65583.9,14904.0,91000,0.0,2.17,6695.5,0.0008,90927.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+1355,1642,Prague,39,Alto,47064.43,20524.83,91000,0.0,2.33,13978.83,0.0052,90526.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1332,1613,south Moravia,37,Muy alto,93072.43,24196.25,90000,0.0,2.33,18178.83,0.0,90000.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2298,2782,west Bohemia,58,Alto,48080.43,23603.67,91000,0.0,1.83,16428.83,0.0166,89489.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+7,9,south Moravia,63,Muy alto,72725.32,24537.5,89000,0.0,2.0,19682.17,0.0002,88982.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+2694,3251,central Bohemia,36,Muy alto,65688.8,20033.83,89000,0.0,3.33,11268.83,0.0009,88919.9,prestamo_preaprobado,Préstamo de consumo preaprobado
+2004,2434,east Bohemia,53,Muy alto,67741.85,26443.08,88000,0.0,1.67,11995.5,0.0007,87938.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+1795,2175,south Moravia,56,Alto,48139.45,20984.17,88000,0.0,2.67,14942.17,0.0032,87718.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+7828,9680,north Bohemia,21,Alto,50269.12,8158.0,88000,0.0,2.5,6012.17,0.0038,87665.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3369,4075,central Bohemia,54,Alto,47006.83,8245.83,88000,0.0,1.67,1095.5,0.0095,87164.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1614,1957,south Moravia,26,Muy alto,74581.08,27304.33,87000,0.0,2.5,15615.83,0.0007,86939.1,prestamo_preaprobado,Préstamo de consumo preaprobado
+2825,3415,south Moravia,25,Alto,42025.07,25848.33,88000,0.0,1.67,14195.5,0.0128,86873.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2659,3210,south Bohemia,35,Alto,46564.68,8086.58,87000,0.0,2.5,7815.5,0.0032,86721.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3787,4567,north Moravia,61,Alto,57845.77,22695.83,86000,0.0,2.17,12178.83,0.0014,85879.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3752,4527,Prague,35,Muy alto,68785.25,18741.42,86000,0.0,3.0,7412.17,0.002,85828.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+506,608,north Moravia,26,Alto,42940.2,18026.67,86000,0.0,1.67,12262.17,0.0051,85561.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2854,3448,Prague,44,Muy alto,72786.28,21837.83,85000,0.0,2.0,17128.83,0.0002,84983.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+36,44,Prague,21,Muy alto,69286.37,21506.33,85000,0.0,2.33,12602.17,0.0006,84949.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+1943,2361,central Bohemia,30,Alto,49576.88,18078.67,85000,0.0,2.0,9212.17,0.0018,84847.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+2731,3297,Prague,30,Alto,54966.47,24756.33,85000,0.0,1.83,15912.17,0.0059,84498.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+1722,2088,north Bohemia,50,Alto,46953.15,22806.33,85000,0.0,2.17,13168.83,0.0079,84328.5,prestamo_preaprobado,Préstamo de consumo preaprobado
+3923,4731,east Bohemia,25,Muy alto,91630.62,24601.83,84000,0.0,2.17,11878.83,0.0001,83991.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3298,3990,west Bohemia,25,Alto,43593.12,7828.17,84000,0.0,2.17,6495.5,0.0049,83588.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+2957,3571,west Bohemia,28,Alto,48820.97,23301.5,84000,0.0,2.33,17895.5,0.0063,83470.8,prestamo_preaprobado,Préstamo de consumo preaprobado
+1603,1944,Prague,41,Alto,47789.28,15645.17,84000,0.0,2.5,7192.17,0.0116,83025.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2908,3515,south Moravia,23,Muy alto,72070.0,18385.17,83000,0.0,1.83,10478.83,0.0006,82950.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+4069,4904,north Bohemia,37,Muy alto,65051.05,7750.67,83000,0.0,1.67,1628.83,0.0008,82933.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+3192,3858,south Bohemia,50,Alto,46687.85,11863.0,82000,0.0,2.17,4605.5,0.0043,81647.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+3060,3701,north Moravia,44,Alto,43110.7,21035.08,84000,0.0,2.33,18775.5,0.0299,81488.4,prestamo_preaprobado,Préstamo de consumo preaprobado
+270,326,west Bohemia,31,Muy alto,89273.97,25736.83,81000,0.0,2.0,16762.17,0.0003,80975.7,prestamo_preaprobado,Préstamo de consumo preaprobado
+2697,3255,central Bohemia,28,Muy alto,69685.82,8792.67,81000,0.0,1.5,1452.17,0.0004,80967.6,prestamo_preaprobado,Préstamo de consumo preaprobado
+2460,2971,Prague,21,Muy alto,58469.93,7501.0,81000,0.0,1.5,2628.83,0.0008,80935.2,prestamo_preaprobado,Préstamo de consumo preaprobado
+3128,3783,Prague,30,Muy alto,61949.57,7464.83,80000,0.0,2.33,7308.83,0.0005,79960.0,prestamo_preaprobado,Préstamo de consumo preaprobado
+4318,5200,north Bohemia,38,Muy alto,72902.62,52087.33,80000,0.0,2.5,40225.0,0.0012,79904.0,prestamo_preaprobado,Préstamo de consumo preaprobado

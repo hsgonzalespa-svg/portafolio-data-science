@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+outputs/
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/

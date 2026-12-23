@@ -1,0 +1,6 @@
+segmento_saldo,cuentas,saldo_prom,ingreso_prom_mes,pct_con_prestamo,pct_con_tarjeta,pct_seguro_otro_banco,pct_leasing_otro_banco,pct_con_sobregiro,retiros_efectivo_mes,sin_prestamo_y_sin_sobregiro
+Muy bajo,900,15079.0,7450.0,0.0533,0.0222,0.1022,0.0333,0.1133,1.73,761
+Bajo,900,24037.0,10000.0,0.0556,0.0378,0.12,0.0378,0.0267,1.81,832
+Medio,900,34964.0,15684.0,0.1133,0.1422,0.1233,0.0733,0.0189,2.03,785
+Alto,900,49503.0,22757.0,0.1511,0.3356,0.1322,0.0933,0.0133,2.22,755
+Muy alto,900,73151.0,32066.0,0.1244,0.4533,0.1133,0.1411,0.0156,2.46,778

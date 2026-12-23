@@ -1,0 +1,32 @@
+{
+  "corte": "1998-12",
+  "ejecutado": "2026-12-23T21:21:48",
+  "spark": "4.3.0",
+  "segundos_por_paso": {
+    "ingesta": 3.3,
+    "calidad": 14.5,
+    "kpis": 3.3,
+    "modelo": 72.1,
+    "campanas": 14.3,
+    "exportacion": 32.2
+  },
+  "segundos_total": 145.6,
+  "filas_por_tabla": {
+    "cuenta_mes": 185615,
+    "kpi_pasivos_mes": 648,
+    "kpi_activos_mes": 66,
+    "kpi_calidad_cartera": 30,
+    "kpi_canales_mes": 203,
+    "kpi_tarjetas_mes": 228,
+    "oportunidades_segmento": 5,
+    "oportunidades_fuga": 3,
+    "cliente_360": 4500,
+    "campana_compra_de_deuda": 11,
+    "campana_prestamo_preaprobado": 500,
+    "campana_tarjeta_digital": 331,
+    "resumen_campanas": 3
+  },
+  "controles_ok": 14,
+  "controles_total": 14,
+  "auc_modelo_riesgo": 0.8657
+}

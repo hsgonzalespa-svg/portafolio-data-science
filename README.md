@@ -12,6 +12,7 @@ Cada proyecto trae su notebook, un reporte en HTML y la documentación del anál
 
 | Proyecto | Pregunta de negocio | Qué muestra |
 | --- | --- | --- |
+| [Engine de KPIs y campañas para banca con PySpark y SQL](./engine-kpis-banca-pyspark) | ¿Cómo automatizo el reporte mensual por producto y a qué clientes llamo en cada campaña? | PySpark, Spark SQL avanzado, controles de calidad, modelo de riesgo con MLlib, cruces tácticos, tablas para Power BI y Looker Studio |
 | [¿Qué promoción vende más? A/B test](./ab-test-promociones) | ¿Cuál de 3 promociones conviene lanzar? | Diseño de experimentos, chequeos, pruebas estadísticas, poder, peeking |
 | [Demanda y promociones: elasticidades, pronóstico y escenarios](./demanda-promociones-jugo) | ¿Cuánto mueve la venta el precio y la promoción, y cuánto voy a vender en 4 semanas? | Elasticidades propias y cruzadas, canibalización, gradient boosting, simulador de escenarios |
 | [Precio óptimo, rebajas y segmentos de precio](./precio-optimo-segmentos) | ¿Cuánto rebajar, a quién y cómo ordenar los precios de la marca? | Modelo de elección (logit), segmentos latentes con EM, disposición a pagar, optimización de margen, bootstrap |
